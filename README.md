@@ -524,6 +524,7 @@ Star this repo if you find it useful ⭐
 | [**✅alt metrix for pubmed and google scholar**](https://chromewebstore.google.com/detail/altmetric-for-pubmed-and/moognpmgdkhdnljndnbbfahhajjhjjac) |Displays research attention metrics, including online mentions and social media engagement.|
 | [**✅ChatSequel**](https://chromewebstore.google.com/detail/chatsequel-chatgpt-auto-c/cdkihfdcmchokmfbpeglffiiknmmjdcj) |ChatSequel is a Chrome extension that automatically continues ChatGPT responses after a user-configurable delay.|
 | [**✅ Browsevo**](https://browsevo.com/) |Optional on-device AI summarizes, compares and answers questions about saved sources with citations on supported Chrome installations; also organizes tabs.|
+| [**✅TextFold**](https://github.com/chenxiachan/textfold) |browser extension transfers the page you are reading to TextFold..|
 </details>
 
 <details> 
