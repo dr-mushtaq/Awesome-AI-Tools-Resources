@@ -648,6 +648,7 @@ Star this repo if you find it useful ⭐
 | [**Alors On Danse Video Maker**](https://alorsondansevideo.com/) | Independent AI: two photos → 13s studio dance video. Not affiliated with Stromae/TikTok. |Paid|
 | [**Bad Times AI**](https://badtimesai.dev/) | Independent AI dance effect: one photo → 14–15s portrait dance video. |Paid|
 | [**I Found You in the Crowd AI**](https://ifoundyouinthecrowdai.com/) | Independent AI scene effect: two photos → balcony/spotlight meeting video. |Paid|
+| [**Seedance AI Video Generator**](https://www.seeddance.io/) | Browser-based AI video generator with text-to-video and image-to-video; first clip free without login. |Freemium|
 | [**KDA Firestarter AI Dance**](https://kdafirestarterai.dev/) | Independent unofficial AI: one photo → 13s 21:9 solo dance video. Not affiliated with Riot Games or K/DA. |Paid|
 | [**A2O LITE NEON AI Dance**](https://a2oliteai.org/) | Independent AI: two photos → 15s neon duo dance with reference soundtrack. |Paid|
 | [**dime dime baby ai**](https://dimedimebabyai.dev/) | Independent AI: one photo → ~5s 9:16 AI dance (Quince Classic or Party Groove). |Paid|
