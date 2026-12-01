@@ -261,6 +261,9 @@ Star this repo if you find it useful ⭐
 | [**Mister Download Manager**](https://github.com/anefzaoui/misterdownloadmanager?fbclid=IwY2xjawVg_yBleHRuA2FlbQIxMABwZG9mAWJyaWQRMVR3WWhhMzZFU2NkSkdwVjFzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfmo2Bmp-1GjJWO8bTujupzjW61SqkwjYJ1aX8XzKNvX1IBG7V9iSogErst0E_aem_HgclL_1JKdvY2QSx1evvbA) |Downloads faster than IDM. Free, forever.|Fee|
 | [**Complete Website Downloader**](https://github.com/AhmadIbrahiim/Website-downloader) |Download the complete source code of any website (including all assets) 🔨..|Fee|
 | [**manga-downloader**](https://github.com/elboletaire/manga-downloader) |Manga Downloader downloads manga chapters from MangaDex and more than 500 other sites and packs them into CBZ, CBR, EPUB or PDF files,.|Fee|
+| [**Plexo**](https://github.com/anmolkapil/plexo) |Download files and torrents faster by combining all your internet connections.|Fee|
+
+
 
 
 </details>
@@ -699,6 +702,7 @@ Star this repo if you find it useful ⭐
 | [**OrkasVideoStudio**](https://github.com/Orkas-AI/Orkas-VideoStudio) | MIT-licensed CLI and MCP toolkit for coding agents to build editable JSON timelines and assemble videos automatically. `Open-Source, TypeScript` |
 | [**shortshort**](https://www.shortshort.io/) | Turns a long video upload or YouTube link into vertical 9:16 shorts with word-by-word captions and face-tracked reframing. `Video, Web, Freemium` |Freemium|
 | [**EveryApp AI Video Generator**](https://everyapp.pro/ai-video-generator) | Describe a scene and get a 4 to 15 second clip with motion and sound from nine models, including Kling 3.0, Veo 3.1 and Seedance 2.0. `Video, Web, Freemium` |Freemium|
+| [**Wan2.2**](https://github.com/Wan-Video/Wan2.2) | Wan: Open and Advanced Large-Scale Video Generative Models |Freemium|
 </details>
 
 <details>
