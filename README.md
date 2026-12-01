@@ -190,6 +190,7 @@ Star this repo if you find it useful ⭐
 | [**ChatGPT**](https://chat.openai.com/) | Chatbot powered by OpenAI for general and professional use. |Chatbot, Paid, Free Tier|
 | [**Copilot**](https://copilot.microsoft.com/) | Microsoft's AI assistant integrated across their ecosystem. | Assistant, Free, Microsoft
 | [**Poe**](https://poe.com/) | Multi-AI platform enabling access to various models. | Multi-Model, Chatbot, Free/Paid |
+| [**Meimaobing**](https://meimaobing.ai/) | AI chat hub and API gateway with one key for 31+ models, compatible with OpenAI and Anthropic APIs. | Multi-Model, API Gateway, Free Trial Credit, Paid |
 | [**Groq**](https://groq.com/) | High-performance inference for LLMs. |Inference, Developer Tools, Free|
 | [**Hugging Face**](https://huggingface.co/) | Hub for AI models, datasets, and ML tools. |Open-Source, Models, Hosting |
 | [**Mistral Chat**](https://chat.mistral.ai/) | Chatbot powered by Mistral models. |Chatbot, Free, Mistral |
