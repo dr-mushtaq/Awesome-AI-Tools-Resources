@@ -308,7 +308,7 @@ Star this repo if you find it useful ⭐
 
 | Title/Link | Description |Free-Paid|
 |---|---|----|
-| [**Mister Download Manager**](https://github.com/anefzaoui/misterdownloadmanager?fbclid=IwY2xjawVg_yBleHRuA2FlbQIxMABwZG9mAWJyaWQRMVR3WWhhMzZFU2NkSkdwVjFzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfmo2Bmp-1GjJWO8bTujupzjW61SqkwjYJ1aX8XzKNvX1IBG7V9iSogErst0E_aem_HgclL_1JKdvY2QSx1evvbA) |Downloads faster than IDM. Free, forever.|Fee|
+| [**Mister Download Manager**⭐](https://github.com/anefzaoui/misterdownloadmanager?fbclid=IwY2xjawVg_yBleHRuA2FlbQIxMABwZG9mAWJyaWQRMVR3WWhhMzZFU2NkSkdwVjFzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfmo2Bmp-1GjJWO8bTujupzjW61SqkwjYJ1aX8XzKNvX1IBG7V9iSogErst0E_aem_HgclL_1JKdvY2QSx1evvbA) |Downloads faster than IDM. Free, forever.|Fee|
 | [**Complete Website Downloader**](https://github.com/AhmadIbrahiim/Website-downloader) |Download the complete source code of any website (including all assets) 🔨..|Fee|
 | [**manga-downloader**](https://github.com/elboletaire/manga-downloader) |Manga Downloader downloads manga chapters from MangaDex and more than 500 other sites and packs them into CBZ, CBR, EPUB or PDF files,.|Fee|
 | [**Plexo**](https://github.com/anmolkapil/plexo) |Download files and torrents faster by combining all your internet connections.|Fee|
@@ -578,7 +578,7 @@ Star this repo if you find it useful ⭐
 | [**✅alt metrix for pubmed and google scholar**](https://chromewebstore.google.com/detail/altmetric-for-pubmed-and/moognpmgdkhdnljndnbbfahhajjhjjac) |Displays research attention metrics, including online mentions and social media engagement.|
 | [**✅ChatSequel**](https://chromewebstore.google.com/detail/chatsequel-chatgpt-auto-c/cdkihfdcmchokmfbpeglffiiknmmjdcj) |ChatSequel is a Chrome extension that automatically continues ChatGPT responses after a user-configurable delay.|
 | [**✅ Browsevo**](https://browsevo.com/) |Optional on-device AI summarizes, compares and answers questions about saved sources with citations on supported Chrome installations; also organizes tabs.|
-| [**✅TextFold**](https://github.com/chenxiachan/textfold) |browser extension transfers the page you are reading to TextFold..|
+| [**✅TextFold⭐**](https://github.com/chenxiachan/textfold) |browser extension transfers the page you are reading to TextFold..|
 </details>
 
 <details> 
@@ -634,7 +634,7 @@ Star this repo if you find it useful ⭐
 | [**✅ClearCrowds**](https://www.clearcrowds.com/) | AI photo cleanup editor for removing crowds, objects, shadows, glare, glasses, and product-photo distractions with focused presets. |
 | [**✅photopea**](https://www.photopea.com/) | Free image edit tool|
 | [**✅PhotoRestore.ai**](https://photorestore.ai) | AI-powered restoration of old and damaged photos — repairs scratches, fading, tears, and colorizes B&W images. Free trial. |
-| [**✅Image-to-Text**](https://www.imagetotext.info/) | Extract text from any image using OCR. |
+| [**✅Image-to-Text⭐**](https://www.imagetotext.info/) | Extract text from any image using OCR. |
 | [**✅Imagen 4**](https://labs.google/fx/tools/image-fx) | for your everyday image needs. It's close to GPT-4o on benchmarks, creates images faster, and you can run it for free at gemini.google.com and in products like Image FX and Whisk. |
 | [**✅Adobe Firefly**](https://firefly.adobe.com/) | Free monthly generative credits, no card required to start. |Free/Paid|
 | [**✅Remove.bg**](https://www.remove.bg/) | Free background removal, no watermark on standard resolution. |Free/Paid|
@@ -680,6 +680,7 @@ Star this repo if you find it useful ⭐
 | [**Neon**](https://neon.com/) | Serverless Postgres with a generous free tier | Free |
 | [**Oracle Cloud Free Tier**](https://www.oracle.com/cloud/free/) | Always-free cloud VMs | Free |
 | [**GitHub Student Developer Pack**](https://education.github.com/pack) | Free developer tools for students | Free |
+| [**Google Drive**](https://youtu.be/77_9tzwh23A?si=18wq0bm8djUbLxkF) | Free developer tools for students | Free |
 </details>
 
 <details> 
@@ -839,7 +840,7 @@ Star this repo if you find it useful ⭐
 | [**Tale**](https://github.com/tale-project/tale) | Self-hosted project workspace where people and AI agents share tasks, files, knowledge, and review reports and work outputs. `Open source` `Self-hosted` `AI agents` |Free|
 | [**AI Workspace**](https://chromewebstore.google.com/detail/ai-workspace-prompt-chat/ldfmddkcmebjfgkjofjalkhcnhdonaco) | AI Workspace: Prompt, Chat & Export Manager - ChatGPT, Claude, Gemini, Grok |Free|
 | [**Hyperfocus**](https://hyperfocus.in/) |Free planner that turns goals into daily progress. |Free|
-| [**weektodo**](https://weektodo.me/download/) |Free planner that turns goals into daily progress. |Free|
+| [**weektodo⭐**](https://weektodo.me/download/) |Free planner that turns goals into daily progress. |Free|
 </details>
 
 <details> 
