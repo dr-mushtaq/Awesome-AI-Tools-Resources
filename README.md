@@ -170,6 +170,56 @@ Star this repo if you find it useful ⭐
 | 38 | [✅ Afforai](https://logically.app/reference-manager) |Research assistant for searching and analysing multiple source | — | — |
 | 39 | [✅ Sourcely](https://app.sourcely.net/signup) |Finds credible academic sources for your writing | — | — |
 | 40 | [JournalCompass](https://journalcompass.com) | Free bilingual search across 43,499 SCI/SSCI journals with CAS zones, IF, review time, APC and AI journal matching | — | — |
+| 1 | Base Search | Search millions of academic documents | — | [base-search.net](https://base-search.net/) |
+| 2 | OpenReview | Public peer reviews of AI papers | — | [openreview.net](https://openreview.net/) |
+| 3 | Scholar Archive | Search millions of archived research papers | — | [scholar.archive.org](https://scholar.archive.org/) |
+| 4 | CORE | Millions of free research papers | Yes | [core.ac.uk](https://core.ac.uk/) |
+| 5 | Connected Papers | See how papers connect visually | — | [connectedpapers.com](https://connectedpapers.com/) |
+| 6 | bioRxiv | Biology preprints before journals | Yes | [biorxiv.org](https://www.biorxiv.org/) |
+| 7 | Semantic Scholar | AI-powered search for research papers | Yes | [semanticscholar.org](https://www.semanticscholar.org/) |
+| 8 | DOAJ | Directory of open-access journals | Yes | [doaj.org](https://doaj.org/) |
+| 9 | medRxiv | Health research preprints, free | Yes | [medrxiv.org](https://www.medrxiv.org/) |
+| 10 | SSRN | Social science papers, free to read | Yes | [ssrn.com](https://www.ssrn.com/) |
+| 11 | UN Data | Official UN statistics in one place | Yes | [data.un.org](https://data.un.org/) |
+| 12 | FRED | Economic data series from the Federal Reserve | Yes | [fred.stlouisfed.org](https://fred.stlouisfed.org/) |
+| 13 | OECD Data Explorer | OECD statistics on member countries | Yes | [data-explorer.oecd.org](https://data-explorer.oecd.org/) |
+| 14 | Data.gov | US government open data | Yes | [data.gov](https://data.gov/) |
+| 15 | IMF Data | IMF economic data by country | Yes | [data.imf.org](https://data.imf.org/) |
+| 16 | Eurostat | Official statistics on Europe | Yes | [ec.europa.eu/eurostat](https://ec.europa.eu/eurostat) |
+| 17 | Australian Bureau of Statistics | Official Australian statistics | Yes | [abs.gov.au](https://www.abs.gov.au/) |
+| 18 | Kaggle Datasets | Thousands of free datasets | Yes | [kaggle.com/datasets](https://www.kaggle.com/datasets) |
+| 19 | Pew Research Center | Survey data on how people live | Yes | [pewresearch.org](https://www.pewresearch.org/) |
+| 20 | Our World in Data | Charts on how the world is changing | Yes | [ourworldindata.org](https://ourworldindata.org/) |
+| 21 | Trove | Australia's digitized newspapers and archives | Yes | [trove.nla.gov.au](https://trove.nla.gov.au/) |
+| 22 | Google Books | Search inside millions of books | Yes | [books.google.com](https://books.google.com/) |
+| 23 | NYPL Digital Collections | New York Public Library's free digital collections | Yes | [digitalcollections.nypl.org](https://digitalcollections.nypl.org/) |
+| 24 | Papers Past | Historic New Zealand newspapers | Yes | [paperspast.natlib.govt.nz](https://paperspast.natlib.govt.nz/) |
+| 25 | Online Books Page | Index of free books online | Yes | [onlinebooks.library.upenn.edu](https://onlinebooks.library.upenn.edu/) |
+| 26 | Internet Archive | Millions of free books, films and recordings | Yes | [archive.org](https://archive.org/) |
+| 27 | WorldCat | Find books in libraries worldwide | Yes | [worldcat.org](https://www.worldcat.org/) |
+| 28 | HathiTrust | Millions of digitized library books | — | [hathitrust.org](https://www.hathitrust.org/) |
+| 29 | Chronicling America | Historic US newspapers, searchable | Yes | [chroniclingamerica.loc.gov](https://chroniclingamerica.loc.gov/) |
+| 30 | Europeana | Millions of European cultural records | Yes | [europeana.eu](https://www.europeana.eu/) |
+| 31 | AFP Fact Check | AFP's fact checks from around the world | Yes | [factcheck.afp.com](https://factcheck.afp.com/) |
+| 32 | Media Bias/Fact Check | Ratings of news source bias | Yes | [mediabiasfactcheck.com](https://mediabiasfactcheck.com/) |
+| 33 | Truth or Fiction | Checks on viral rumors and claims | Yes | [truthorfiction.com](https://www.truthorfiction.com/) |
+| 34 | BOOM Live | Fact checks from India | Yes | [boomlive.in](https://www.boomlive.in/) |
+| 35 | Maldita | Spanish fact-checking organization | Yes | [maldita.es](https://maldita.es/) |
+| 36 | Full Fact | UK fact checks on news claims | Yes | [fullfact.org](https://fullfact.org/) |
+| 37 | Lead Stories | Fact checks on viral posts | Yes | [leadstories.com](https://leadstories.com/) |
+| 38 | AllSides | One story from left, center and right | Yes | [allsides.com](https://www.allsides.com/) |
+| 39 | Reuters Fact Check | Reuters checks viral claims | Yes | [reuters.com/fact-check](https://www.reuters.com/fact-check/) |
+| 40 | AP Fact Check | AP checks claims in the news | Yes | [apnews.com/ap-fact-check](https://apnews.com/hub/ap-fact-check) |
+| 41 | NotebookLM | Ask questions across your own files | Yes | [notebooklm.google.com](https://notebooklm.google.com/) |
+| 42 | Hypothesis | Annotate any web page and share notes | Yes | [hypothes.is](https://hypothes.is/) |
+| 43 | Litmaps | Map the literature around a paper | — | [litmaps.com](https://www.litmaps.com/) |
+| 44 | Mendeley | Free reference manager and PDF reader | Yes | [mendeley.com](https://www.mendeley.com/) |
+| 45 | Perplexity | AI search that cites its sources | Yes | [perplexity.ai](https://www.perplexity.ai/) |
+| 46 | ResearchRabbit | Free paper discovery and alerts | Yes | [researchrabbit.ai](https://www.researchrabbit.ai/) |
+| 47 | Open Knowledge Maps | Visual maps of research topics | Yes | [openknowledgemaps.org](https://openknowledgemaps.org/) |
+| 48 | Keenious | Find papers related to your text | — | [keenious.com](https://keenious.com/) |
+| 49 | Zotero | Free tool to collect and cite sources | Yes | [zotero.org](https://www.zotero.org/) |
+| 50 | Obsidian | Free notes app that links ideas | Yes | [obsidian.md](https://obsidian.md/) |
 | — | — |
  
 
