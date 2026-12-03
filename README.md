@@ -302,6 +302,14 @@ Star this repo if you find it useful ⭐
 | [**✅WizGenerator Story Generator**](https://wizgenerator.com/tools/story-generator/) | Free browser-based story generator for drafting original fiction by prompt, genre, tone, length, and point of view. |
 </details>
 
+<details> 
+<summary> <h2>📚 Research paper reading </h2> </summary>
+
+| Title/Link | Description |
+|---|---|
+| [**Shelf🌟**](https://github.com/MohamedChebbi123/SHELF) | A private, local-first library and reader for PDFs, e-books, Word documents and notes on Windows |
+
+</details>
 
 <details> 
 <summary> <h2>📚 Downloader   </h2> </summary>
@@ -617,6 +625,7 @@ Star this repo if you find it useful ⭐
 | Title/Link | Description |Free-Paid|
 |---|---|---|
 | [**✅Aurcue**](https://www.aurcue.com) | AI personal aesthetic assistant for color analysis, outfit guidance, hairstyles, and glasses from one photo. |
+| [**✅PixFinder**](https://pixfinder.app/) | Find any image by typing what you see |
 | [**✅Blur Background**](https://blurbackground.vip) | Automatically blur photo backgrounds in the browser for portraits, products, and social media images. |
 | [**✅HairWow**](https://www.gohairwow.com) | AI hairstyle try-on for previewing haircuts, colors, beards, and barber references from one photo. |
 | [**✅Image Describer**](https://imagedescriber.dev) | Generate detailed descriptions of uploaded images for accessibility, study, and content workflows in the browser. |
