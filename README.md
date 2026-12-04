@@ -1187,6 +1187,56 @@ Star this repo if you find it useful ⭐
 | [48. Smallpdf](https://smallpdf.com/) | Edit, convert, compress, and manage PDF files. |
 | [49. iLovePDF](https://ilovepdf.com/) | Merge, split, compress, and convert PDF documents. |
 | [50. 10 Minute Mail](https://10minutemail.com/) | Generate temporary email addresses that expire automatically. |
+| [**FSI Languages**](https://fsi-languages.yojik.eu/) | Free US diplomat language courses covering multiple languages. `Languages, Courses, Free` |
+| [**Tofugu**](https://www.tofugu.com/) | Japanese learning guides, grammar explanations and free educational articles. `Japanese, Learning, Free` |
+| [**Deutsch.info**](https://deutsch.info/) | Free German courses with grammar lessons and interactive exercises. `German, Courses, Free` |
+| [**Français Facile**](https://www.francaisfacile.com/) | French grammar, vocabulary and exercises for all learning levels. `French, Exercises, Free` |
+| [**StudySpanish**](https://studyspanish.com/) | Spanish grammar lessons, pronunciation guides and interactive quizzes. `Spanish, Grammar, Free` |
+| [**SpanishDict**](https://www.spanishdict.com/) | Spanish-English dictionary with verb conjugations, translations and lessons. `Spanish, Dictionary, Free` |
+| [**Learn Arabic Online**](https://www.learnarabiconline.com/) | Free Arabic lessons covering alphabets, vocabulary and grammar from scratch. `Arabic, Courses, Free` |
+| [**IE Languages**](https://ielanguages.com/) | Free language tutorials, vocabulary lists, grammar and everyday phrases. `Languages, Tutorials, Free` |
+| [**Imabi**](https://imabi.org/) | Detailed Japanese grammar explanations and comprehensive language-learning lessons. `Japanese, Grammar, Free` |
+| [**One World Italiano**](https://www.oneworlditaliano.com/) | Free Italian lessons with grammar explanations and interactive exercises. `Italian, Courses, Free` |
+| [**RFI Français Facile**](https://francaisfacile.rfi.fr/) | Learn French through simplified news, listening activities and exercises. `French, Listening, Free` |
+| [**NHK Easy News**](https://news.web.nhk/news/easy/) | Daily Japanese news written in simplified language for learners. `Japanese, News, Free` |
+| [**StoryLearning**](https://storylearning.com/) | Language-learning stories, educational resources and practical learning guides. `Languages, Stories, Learning` |
+| [**Slow German**](https://slowgerman.com/) | German podcasts spoken slowly to improve listening and vocabulary. `German, Podcasts, Free` |
+| [**Notes in Spanish**](https://www.notesinspanish.com/) | Spanish podcasts featuring natural conversations and listening practice. `Spanish, Podcasts, Listening` |
+| [**TV5MONDE Apprendre**](https://apprendre.tv5monde.com/) | Learn French through educational videos and interactive listening exercises. `French, Videos, Free` |
+| [**Radio Ambulante**](https://radioambulante.org/) | Spanish audio stories with transcripts for listening comprehension practice. `Spanish, Podcasts, Stories` |
+| [**Easy German**](https://www.easygerman.org/) | German street interviews and authentic conversations for language learners. `German, Videos, Listening` |
+| [**Language Reactor**](https://www.languagereactor.com/) | Dual subtitles and vocabulary tools for learning through online videos. `Languages, Subtitles, Tools` |
+| [**Dreaming**](https://www.dreaming.com/) | Comprehensible-input language videos organized by difficulty level. `Languages, Videos, Learning` |
+| [**Tandem**](https://www.tandem.net/) | Connect with native speakers for language exchange and conversation practice. `Languages, Exchange, Free` |
+| [**HelloTalk**](https://www.hellotalk.com/) | Practice languages through text, voice messages and native-speaker conversations. `Languages, Chat, Community` |
+| [**InterPals**](https://www.interpals.net/) | Find international pen pals and language exchange partners. `Languages, Penpals, Community` |
+| [**MyLanguageExchange**](https://www.mylanguageexchange.com/) | Find language partners for text, voice and conversation practice. `Languages, Exchange, Community` |
+| [**Polyglot Club**](https://polyglotclub.com/) | Language exchange events, community discussions and practice sessions. `Languages, Community, Events` |
+| [**PenPal World**](https://www.penpalworld.com/) | Connect with international pen pals and language-learning partners. `Languages, Penpals, Community` |
+| [**Meetup**](https://www.meetup.com/) | Discover local language groups, conversation clubs and exchange events. `Languages, Events, Community` |
+| [**Hilokal**](https://www.hilokal.com/) | Practice speaking through live audio rooms and group conversations. `Languages, Speaking, Community` |
+| [**Bilingua**](https://bilingua.io/) | Match with language exchange partners for conversational practice. `Languages, Exchange, Community` |
+| [**Conversation Exchange**](https://www.conversationexchange.com/) | Find online or local language partners for text and voice practice. `Languages, Exchange, Free` |
+| [**Wiktionary**](https://www.wiktionary.org/) | Free multilingual dictionary with definitions, translations and pronunciations. `Languages, Dictionary, Free` |
+| [**Linguee**](https://www.linguee.com/) | Find translations and contextual examples from bilingual texts. `Languages, Translation, Free` |
+| [**Jisho**](https://jisho.org/) | Japanese-English dictionary with kanji information and example sentences. `Japanese, Dictionary, Free` |
+| [**MDBG**](https://www.mdbg.net/) | Chinese-English dictionary with pinyin, character information and translations. `Chinese, Dictionary, Free` |
+| [**Verbix**](https://www.verbix.com/) | Explore verb conjugations and grammatical forms across multiple languages. `Languages, Grammar, Tools` |
+| [**IPA Chart**](https://www.ipachart.com/) | Interactive phonetic alphabet chart for learning and hearing speech sounds. `Languages, Pronunciation, Tools` |
+| [**Naver Dictionary**](https://en.dict.naver.com/) | Korean-English dictionary with translations and vocabulary resources. `Korean, Dictionary, Free` |
+| [**Reverso**](https://www.reverso.net/) | Contextual translations, grammar tools and vocabulary learning resources. `Languages, Translation, Tools` |
+| [**WordReference**](https://www.wordreference.com/) | Multilingual dictionaries and community forums for difficult expressions. `Languages, Dictionary, Community` |
+| [**Glosbe**](https://glosbe.com/) | Multilingual dictionary featuring translations and example sentences. `Languages, Dictionary, Free` |
+| [**Cultural Atlas**](https://culturalatlas.sbs.com.au/) | Country-specific guides covering cultural traditions, etiquette and communication. `Culture, Research, Free` |
+| [**StoryWeaver**](https://storyweaver.org.in/) | Free illustrated children's stories and books in multiple languages. `Languages, Books, Free` |
+| [**Global Voices**](https://globalvoices.org/) | International news and perspectives translated by local contributors. `Culture, News, Translation` |
+| [**World Podcasts**](https://worldpodcasts.com/) | Discover podcasts and audio content from countries worldwide. `Languages, Podcasts, Culture` |
+| [**France 24**](https://www.france24.com/) | International news and reports in French, English, Arabic and Spanish. `Languages, News, Videos` |
+| [**BBC Mundo**](https://www.bbc.com/mundo) | International news, reports and educational content in Spanish. `Spanish, News, Free` |
+| [**Simple Wikipedia**](https://simple.wikipedia.org/) | Encyclopedia articles written in simplified English for easier reading. `English, Reading, Free` |
+| [**Unite for Literacy**](https://uniteforliteracy.com/) | Illustrated picture books with audio narration in multiple languages. `Languages, Books, Audio` |
+| [**International Children's Digital Library**](https://en.childrenslibrary.org/) | Digital children's books and stories from different cultures worldwide. `Languages, Books, Free` |
+| [**LyricsTranslate**](https://lyricstranslate.com/) | Explore multilingual song lyrics and translations contributed by fans. `Languages, Music, Translation` |
 </details>
 
 
