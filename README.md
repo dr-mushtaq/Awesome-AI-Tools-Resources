@@ -597,6 +597,7 @@ Star this repo if you find it useful ⭐
 | Title/Link | Description |
 |---|---|
 | [**✅Alan Becker**](https://www.youtube.com/@alanbecker) |Teach Math  using Cartoon|
+| [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) | Replay structured drawing instructions as whiteboard explanations and inspect model comparisons; new lessons require API keys. |
 </details>
 
 <details> 
