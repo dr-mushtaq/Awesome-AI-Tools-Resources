@@ -777,6 +777,7 @@ Star this repo if you find it useful ⭐
 
 | Title/Link | Description |
 |---|---|
+| [**HumanPen**](https://humanpen.net) | Rewrites whole DOCX and PPTX documents in place, in the original language across 35 languages including Arabic. `Writing, Web, Freemium` |
 | [**WarmQuant**](https://warmquant.com/) | Turns notes into editable English drafts using writing angles, author and reader personas, with saved drafts. `Writing, Web, Freemium` |
 | [**You.com**](https://you.com/) | AI-powered search and writing assistant. |
 | [**Video to Blog**](https://www.videotoblog.com/) | Converts video content into written blog posts. |
