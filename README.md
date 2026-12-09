@@ -669,6 +669,7 @@ Star this repo if you find it useful ⭐
 | [**✅AUTOMATIC1111 WebUI**](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | The most beginner-friendly free interface for running Stable Diffusion on your own machine. |Free|
 | [**✅Qwen-Image**](https://huggingface.co/Qwen) | Apache 2.0 license (clear commercial rights), particularly good at rendering readable text inside images. |Apache 2.0, Free|
 | [**EveryApp AI Image Generator**](https://everyapp.pro/ai-image-generator) | Describe a picture and get a finished image from a choice of nine models, including Nano Banana, Midjourney and FLUX.2. `Image, Web, Freemium` |Freemium|
+| [**AI Glow Studio**](https://zerobox.fastmesh.dev/app/ai-glow-remix) | Browser AI portrait lighting studio with 6 cinema looks, an interactive before/after slider, and downloadable .CUBE 3D LUTs. `Image, Photo Editing, Web, Freemium` |Freemium|
 </details>
 
 <details> 
