@@ -247,6 +247,7 @@ Star this repo if you find it useful ⭐
 | [**Mistral Chat**](https://chat.mistral.ai/) | Chatbot powered by Mistral models. |Chatbot, Free, Mistral |
 | [**Hinge MCP**](https://f0rr0.github.io/hinge-mcp/) | Connects Hinge to Claude for feedback on profiles, reply drafts in your own voice, and conversation review. | Dating Assistant, Free, Local MCP |
 | [**Eventtia MCP**](https://www.eventtia.com/mcp-server/) | Official remote MCP server to manage Eventtia events, attendees, registrations, agendas, check-ins and payments from any AI assistant. | Event Management, Remote MCP, OAuth, Requires Eventtia account |
+| [**Improvado MCP**](https://improvado.io/docs-section-topic/improvado-mcp) | Hosted MCP server for querying advertising and analytics data connected to an Improvado workspace. Uses Streamable HTTP and OAuth. | Marketing Analytics, Remote MCP, OAuth, Requires Improvado account |
 | [**Pi (Inflection AI)**](https://heypi.com/) | Personalized AI chatbot assistant. |Personal Assistant, Free |
 | [**DeepSeek Chat**](https://chat.deepseek.com/) | Open-source chat assistant by DeepSeek. |Open-Source, Chatbot, Free |
 | [**Andi Search**](https://andisearch.com/) | AI-powered search engine with conversational answers. |Search, Chatbot, Free |
