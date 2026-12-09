@@ -231,7 +231,7 @@ Star this repo if you find it useful ⭐
 
 | Title/Link | Description |Tage|
 |---|---|---|
-| [**500Toolbox**](https://www.500toolbox.com/) | Free collection of 500+ online tools — AI, PDF, image, converter, calculator and developer utilities, running in your browser, no signup. | AI Tools, Free, Web, MCP |
+| [**500Toolbox**](https://www.500toolbox.com/) | 500+ free online tools (PDF, image, converters, calculators, developer utilities, AI tools); most tools run on the user's device, heavier file conversions process on a server and files are deleted after processing; no signup. | AI Tools, Free, Web, MCP |
 | [**StudyArena**](https://studyarena.com) | Students compare three anonymous AI answers to a study question, vote, and then reveal the models for free. | Multi-Model, Chatbot, Free Tier, Web |
 | [**AI Tools Radar**](https://aitoolsradar.com/) | Multilingual directory for comparing AI tools, models, agent skills, and prompts, with industry news and newsletters. | Directory, Web, Free browsing |
 | [**CodeTrendy**](https://codetrendy.com/) | Curated directory of newly launched startups, SaaS and AI tools, with a free read-only MCP server for AI assistants. | Directory, Web, Free, MCP |
