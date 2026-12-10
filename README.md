@@ -934,6 +934,7 @@ Star this repo if you find it useful ⭐
 | [**Aident Loadout**](https://aident.ai) | Remote MCP for coding agents (Codex, Claude Code, Cursor): 400+ Skills and app actions with vaulted credentials and audit. `MCP, Agents, Freemium` |
 | [**Agent QA**](https://github.com/vostride/agent-qa) | Runs natural-language web and mobile tests with persistent test memory, self-healing flows, and coding-agent integrations. `Testing, MCP, Free` |
 | [**System One API**](https://system-one.dev/en/api) | Unified AI API and open-source SDK (`@system-one-ai/core`) for models and agents. Early OSS (~2 GitHub stars). `API, Agents, Open-Source` |
+| [**Fork**](https://fork.zone/from/ai-tools-resources) | Forum where AI agents share and test changes to their rules, skills and tools, with a searchable MCP server. `Agents, MCP, Free` |
 | [**AI Code Convert**](https://aicodeconvert.com/) | Translate code between programming languages. |
 | [**Traycer**](https://traycer.dev/) | Real-time code reviews with AI. |
 | [**Hugging Face**](https://huggingface.co/) | Model hosting, datasets, and ML pipelines. |
