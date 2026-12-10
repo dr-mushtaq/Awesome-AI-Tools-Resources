@@ -774,6 +774,7 @@ Star this repo if you find it useful ⭐
 | [**shortshort**](https://www.shortshort.io/) | Turns a long video upload or YouTube link into vertical 9:16 shorts with word-by-word captions and face-tracked reframing. `Video, Web, Freemium` |Freemium|
 | [**EveryApp AI Video Generator**](https://everyapp.pro/ai-video-generator) | Describe a scene and get a 4 to 15 second clip with motion and sound from nine models, including Kling 3.0, Veo 3.1 and Seedance 2.0. `Video, Web, Freemium` |Freemium|
 | [**Wan2.2**](https://github.com/Wan-Video/Wan2.2) | Wan: Open and Advanced Large-Scale Video Generative Models |Freemium|
+| [ViralForge](https://github.com/fendouai/ViralForge) | Analyze local video structure and export editable projects through CLI/MCP; generation adapters remain incomplete. | Open-source local tools |
 </details>
 
 <details>
