@@ -456,6 +456,7 @@ Star this repo if you find it useful ⭐
 | [46. Google NotebookLM](https://notebooklm.google.com/) | Turn your documents and research materials into AI-powered summaries and audio discussions. |
 | [47. ElevenLabs](https://elevenlabs.io/) | Generate realistic AI voices, speech, and audio content. |
 | [48. Suno](https://suno.com/) | Create AI-generated songs and music from text prompts. |
+| [**BeatMusic**](https://beatmusic.ai/) | AI music generator that turns a mood, style or your lyrics into original songs with vocals. |
 | [49. Excalidraw](https://excalidraw.com/) | Create free, hand-drawn-style diagrams and visual explanations. |
 | [50. Google Labs](https://labs.google/) | Explore Google's latest AI experiments and emerging technologies. |
 | [1. MIT OpenCourseWare](https://ocw.mit.edu/) | MIT's course materials, free. |
@@ -774,6 +775,7 @@ Star this repo if you find it useful ⭐
 | [**shortshort**](https://www.shortshort.io/) | Turns a long video upload or YouTube link into vertical 9:16 shorts with word-by-word captions and face-tracked reframing. `Video, Web, Freemium` |Freemium|
 | [**EveryApp AI Video Generator**](https://everyapp.pro/ai-video-generator) | Describe a scene and get a 4 to 15 second clip with motion and sound from nine models, including Kling 3.0, Veo 3.1 and Seedance 2.0. `Video, Web, Freemium` |Freemium|
 | [**Wan2.2**](https://github.com/Wan-Video/Wan2.2) | Wan: Open and Advanced Large-Scale Video Generative Models |Freemium|
+| [**BeatMV**](https://beatmv.ai/) | AI music video generator that turns any song or MP3 into a beat-synced video. |
 </details>
 
 <details>
@@ -786,6 +788,7 @@ Star this repo if you find it useful ⭐
 | [**Video to Blog**](https://www.videotoblog.com/) | Converts video content into written blog posts. |
 | [**Perplexity.ai**](https://www.perplexity.ai/) | Research assistant that answers questions with citations. |
 | [**kdpbook.io**](https://kdpbook.io/?utm_source=dr-mushtaq-awesome-ai-tools&utm_medium=github) | AI book studio for Amazon KDP: describe a book in a chat, get print PDF, cover, Kindle eBook and listing. `Writing, Web, Freemium` |
+| [**GuruTrans**](https://gurutrans.app/) | AI translation and text tools in the browser: translate text, rewrite it in other styles, and convert text to Morse, ASCII or binary. |
 </details>
 
 <details> 
