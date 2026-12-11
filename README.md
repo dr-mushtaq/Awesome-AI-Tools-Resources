@@ -947,6 +947,7 @@ Star this repo if you find it useful ⭐
 | [**RunAPI MCP Server**](https://github.com/runapi-ai/mcp) | Discovers models and runs image, video, music, audio, and other model API tasks from AI agents. `MCP, Models, Open-Source` |
 | [**YYLO**](https://github.com/yylo-dev/yylo) | Command-line orchestrator for coding agents with typed task, validation, merge, and release-readiness boundaries in a dedicated branch/worktree. `Agents, CLI, Open-Source` |
 | [**zencoder**](https://zencoder.ai/download) | Latest ML papers with linked code. |
+| [**Verre**](https://github.com/EveningStudy/verre) | Lightweight (~14 MB) open-source native Rust + Tauri 2 desktop and headless web (verre serve) client that unifies 22 official coding-agent CLIs (Claude Code, Codex, Devin, Kiro, Antigravity, Gemini CLI, DeepSeek, OpenCode, Pi) in one window with zero system-prompt or MCP injection, raw JSON wire logs, read-only cross-tool history search, side-by-side linked child sessions, LAN/Tailscale mobile approvals, and local offline voice input. MIT licensed, 8 UI languages (EN/ZH/JA/KO/DE/ES/FR). |
 </details>
 
 <details> 
