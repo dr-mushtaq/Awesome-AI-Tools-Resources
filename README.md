@@ -906,6 +906,7 @@ Star this repo if you find it useful ⭐
 | [**LogNorm**](https://lognorm.com) | SEO and GEO growth backlog worked by AI agents (Claude Code, Codex, Cursor) via MCP; free plan for 1 website. |
 | [**looot-seo**](https://github.com/loootai/looot-seo) | Self-hosted, MIT-licensed SEO workspace for rank tracking, keyword research, SERP snapshots and backlinks; shows the price of each refresh before it runs. Data is prepaid per call through looot. |Paid|
 | [**AI Visibility Checker**](https://aivisibility.pro/) | See whether ChatGPT, Gemini, Claude and Perplexity recommend your brand, and where they leave you out. |Paid-Free|
+| [**Sitewalk**](https://sitewalkseo.com/) | Technical SEO audit and monitoring inside ChatGPT: ranks site problems by impact with a plain fix, and emails you when a new serious problem appears. |Paid-Free|
 </details>
 
 <details> 
