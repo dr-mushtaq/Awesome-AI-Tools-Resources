@@ -312,6 +312,7 @@ Star this repo if you find it useful ⭐
 
 | Title/Link | Description |
 |---|---|
+| [**PaperFlow**](https://paperflow.one/) | Summarize and translate selectable-text research PDFs, export Markdown notes, and check the original paper for accuracy. `Research, PDF, Web, Freemium` |
 | [**Shelf🌟**](https://github.com/MohamedChebbi123/SHELF) | A private, local-first library and reader for PDFs, e-books, Word documents and notes on Windows |
 
 </details>
