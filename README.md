@@ -254,6 +254,7 @@ Star this repo if you find it useful ⭐
 | [**✅kimi**](https://www.kimi.com/) | AI assistant known for long-context reading and reasoning. Works in the browser with no install, and can handle large document uploads.. |Search, Chatbot, Free |
 | [**✅kimi**](https://www.kimi.com/) | AI assistant known for long-context reading and reasoning. Works in the browser with no install, and can handle large document uploads.. |Search, Chatbot, Free |
 | [**EveryApp AI tools**](https://everyapp.pro/collections/ai-tools) | Chat with Claude, GPT and Gemini, generate and edit images, video and 3D models, and upscale, subtitle, dub and translate, in one place. | Multi-Model, Chatbot, Web, Freemium |
+| [**GPTBot.uz**](https://gptbot.uz/en/) | Browser AI chat in Russian and Uzbek, no installation: 3 free trial answers, then a paid package. | Chatbot, Web, Uzbek, Russian, Trial, Paid |
 </details>
 
 <details> 
