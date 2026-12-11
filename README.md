@@ -670,6 +670,8 @@ Star this repo if you find it useful ⭐
 | [**✅AUTOMATIC1111 WebUI**](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | The most beginner-friendly free interface for running Stable Diffusion on your own machine. |Free|
 | [**✅Qwen-Image**](https://huggingface.co/Qwen) | Apache 2.0 license (clear commercial rights), particularly good at rendering readable text inside images. |Apache 2.0, Free|
 | [**EveryApp AI Image Generator**](https://everyapp.pro/ai-image-generator) | Describe a picture and get a finished image from a choice of nine models, including Nano Banana, Midjourney and FLUX.2. `Image, Web, Freemium` |Freemium|
+| [**FrameSprite**](https://www.framesprite.com/) | Generate 2D game sprites with AI and animate character images into transparent PNG frames, GIFs, or sprite sheets. `Image, Animation, Freemium` |Freemium|
+
 </details>
 
 <details> 
