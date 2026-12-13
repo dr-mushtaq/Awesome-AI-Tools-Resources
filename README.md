@@ -681,6 +681,11 @@ Star this repo if you find it useful ⭐
 | [**✅Grok**](https://grok.com/) | or brainstorming and creative work. Claude has a "fresh" conversational feel and tends to suggest|[]()|
 | **✅Codex**| Codex is an AI model created by OpenAI. It powers tools like GitHub Copilot and the coding features in ChatGPT|[1](https://amanxai.com/2026/04/18/code-in-minutes-using-codex/?fbclid=IwY2xjawRP_0dleHRuA2FlbQIxMQBzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEe0gmfLVLzlm5NnHg2-VzWCA20CWs_08Nsr-88idjM4pp4D7NDoYWkZ1yjtA8_aem_xuT8mDF3509oFHO_JED1Qg)[-2](https://academy.openai.com/public/clubs/builders-etkn1/videos/codex-for-software-engineers-2026-03-13)[-3](https://charliehills.substack.com/p/codex-beginner-advanced?utm_source=share&utm_medium=android&r=f2squ)[-4](https://youtu.be/bGALxRWI10A?si=HBLCHQNDj3X0YmcE)|
 | [**Bolt.new**](https://bolt.new/) | Fast way to start writing and deploying code. |
+| [**✅ OpenCode**](https://github.com/anomalyco/opencode) | Best overall coding agent with flexible model support and free access through OpenCode Zen. |
+| [**✅ Gemini CLI**](https://github.com/google-gemini/gemini-cli) | Best free allowance, with generous Gemini model access through Google's free quota. |
+| [**✅ Kilo Code**](https://github.com/Kilo-Org/kilocode) | Best variety of free models, with automatic free-model routing. |
+| [**✅ Cline**](https://github.com/cline/cline) | Best for IDE users who want an AI coding agent directly inside VS Code. |
+| [**✅ Crush**](https://github.com/charmbracelet/crush) | Best terminal experience, with a polished interface and free Charm Hyper access. |
 </details>
 
 <details> 
