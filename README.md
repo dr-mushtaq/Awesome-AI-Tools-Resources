@@ -248,6 +248,7 @@ Star this repo if you find it useful ⭐
 | [**Hinge MCP**](https://f0rr0.github.io/hinge-mcp/) | Connects Hinge to Claude for feedback on profiles, reply drafts in your own voice, and conversation review. | Dating Assistant, Free, Local MCP |
 | [**Eventtia MCP**](https://www.eventtia.com/mcp-server/) | Official remote MCP server to manage Eventtia events, attendees, registrations, agendas, check-ins and payments from any AI assistant. | Event Management, Remote MCP, OAuth, Requires Eventtia account |
 | [**Improvado MCP**](https://improvado.io/docs-section-topic/improvado-mcp) | Hosted MCP server for querying advertising and analytics data connected to an Improvado workspace. Uses Streamable HTTP and OAuth. | Marketing Analytics, Remote MCP, OAuth, Requires Improvado account |
+| [**Lead Scorer MCP**](https://lead-scorer.com/mcp-server) | Connects AI assistants to a B2B workspace for monitoring posts and comments, scheduling approved LinkedIn content, and qualifying prospects. | Marketing, CRM, Remote MCP, OAuth, Free Tier |
 | [**Pi (Inflection AI)**](https://heypi.com/) | Personalized AI chatbot assistant. |Personal Assistant, Free |
 | [**DeepSeek Chat**](https://chat.deepseek.com/) | Open-source chat assistant by DeepSeek. |Open-Source, Chatbot, Free |
 | [**Andi Search**](https://andisearch.com/) | AI-powered search engine with conversational answers. |Search, Chatbot, Free |
