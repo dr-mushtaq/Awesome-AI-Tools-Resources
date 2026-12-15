@@ -136,6 +136,7 @@ Star this repo if you find it useful ⭐
 | 6 | [Catalyzex](https://www.catalyzex.com/) | AI research discovery with browser extensions | [1](https://addons.mozilla.org/en-US/firefox/addon/code-finder-catalyzex/?fbclid=IwAR2N_I1htqKSaHEZ-gYoa-J4AVnBpZKyZmLvK5Y8sjuS1hDDY_s-LEZKKbQ)[-2](https://chrome.google.com/webstore/detail/aiml-papers-with-code-eve/aikkeehnlfpamidigaffhfmgbkdeheil)[-3](https://www.youtube.com/watch?v=Oht0VwWad1g) | — |
 | 7 | [Semantic Scholar](https://www.semanticscholar.org/) | AI-powered paper search | — | — |
 | 8 | [Content Mine](http://contentmine.org/) | Open access text mining | — | — |
+| 17 | [Zotero](https://www.zotero.org/) | Reference management | Research | — |
 | 9 | [Elicit](https://elicit.org/) | AI tool for literature reviews | — | — |
 | 10 | [Paper Digest](https://www.paperdigest.org/) | Auto-summary of research papers | — | — |
 | 11 | [Papers with Code](https://paperswithcode.com/) | Papers + Code + evaluation tables | — | — |
@@ -310,6 +311,8 @@ Star this repo if you find it useful ⭐
 | [**Chatbot Arena**](https://chat.lmsys.org/) | Platform to compare LLMs in real-time chat battles. |
 | [**✅Writing Tools**](https://chat.lmsys.org/) | Writing Tools is an Apple Intelligence-inspired application for Windows, Linux, and macOS that supercharges your writing with an AI LLM (cloud-based or local).. |
 | [**✅WizGenerator Story Generator**](https://wizgenerator.com/tools/story-generator/) | Free browser-based story generator for drafting original fiction by prompt, genre, tone, length, and point of view. |
+| [Writefull](https://www.writefull.com/) | Academic writing | 
+| [Overleaf](https://www.overleaf.com/) | LaTeX collaboration |
 </details>
 
 <details> 
@@ -723,6 +726,7 @@ Star this repo if you find it useful ⭐
 | [**Gling.ai**](https://www.gling.ai/) | AI video editing tool for creators. |
 | [**Online Video Cutter**](https://online-video-cutter.com/) | Simple video trimming and cutting tool. |
 | [**Jitter**](https://jitter.video/) | Motion design tool for animated videos. |
+| [Descript](https://www.descript.com/) | Audio and video editing | Free and Paid |
 | [**Renderforest**](https://www.renderforest.com/) | Video, logo, and website maker. |
 | [**Lumen5**](https://lumen5.com/) | Turn text into video content. |
 | [**videos.social**](https://videos.social/?utm_source=dr-mushtaq-awesome-ai-tools&utm_medium=directory&utm_campaign=listing-wave-d) | Turn blogs, PDFs, and prompts into editable faceless videos. Start free — 1 render included. |
