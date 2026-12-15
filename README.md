@@ -128,6 +128,7 @@ Star this repo if you find it useful ⭐
 | No. | Tool | Description | Resources | Feedback |
 |-----|------|-------------|-----------|----------|
 | 1 | [Mendeley](https://www.mendeley.com/) | Reference manager and academic social network | — | — |
+| 1 | [World Models Atlas](https://worldmodelsatlas.site/) | Browsable atlas of world-model papers, projects and datasets, with links to original research and comparison records. | — | — |
 | 2 | [Naimai](https://www.naimai.fr/) | Literature management tutorial | [1](https://yaassinekaddi.medium.com/scientific-literature-generation-ii-73628aebd4fb) | — |
 | 3 | [Docear](https://www.docear.org/) | Academic literature management tool | — | — |
 | 4 | [Connected Papers](https://www.connectedpapers.com/) | Visualize relationships between papers | — | — |
