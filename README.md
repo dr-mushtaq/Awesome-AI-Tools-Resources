@@ -131,6 +131,7 @@ Star this repo if you find it useful ⭐
 | 2 | [Naimai](https://www.naimai.fr/) | Literature management tutorial | [1](https://yaassinekaddi.medium.com/scientific-literature-generation-ii-73628aebd4fb) | — |
 | 3 | [Docear](https://www.docear.org/) | Academic literature management tool | — | — |
 | 4 | [Connected Papers](https://www.connectedpapers.com/) | Visualize relationships between papers | — | — |
+| 7 | [Scite](https://scite.ai/) | Citation analysis | Research | — |
 | 5 | [Perplexity AI](https://www.perplexity.ai/) | AI-powered research assistant | — | — |
 | 6 | [Catalyzex](https://www.catalyzex.com/) | AI research discovery with browser extensions | [1](https://addons.mozilla.org/en-US/firefox/addon/code-finder-catalyzex/?fbclid=IwAR2N_I1htqKSaHEZ-gYoa-J4AVnBpZKyZmLvK5Y8sjuS1hDDY_s-LEZKKbQ)[-2](https://chrome.google.com/webstore/detail/aiml-papers-with-code-eve/aikkeehnlfpamidigaffhfmgbkdeheil)[-3](https://www.youtube.com/watch?v=Oht0VwWad1g) | — |
 | 7 | [Semantic Scholar](https://www.semanticscholar.org/) | AI-powered paper search | — | — |
@@ -150,6 +151,7 @@ Star this repo if you find it useful ⭐
 | 21 | [Bing](https://www.bing.com/) | Web & scholarly search | — | — |
 | 22 | [Komo AI](https://www.komo.ai/) | AI-powered search engine | — | — |
 | 23 | [You.com](https://you.com/) | Personalized AI search | — | — |
+| 8 | [Scholarcy](https://www.scholarcy.com/) | Paper summarization | Research | — |
 | 24 | [Yep](https://yep.com/) | Search engine supporting content creators | — | — |
 | 25 | [Andi Search](https://andisearch.com/) | Visual and conversational search | — | — |
 | 26 | [Trending AI Papers](https://trendingpapers.com/) | ML paper trends tracker | — | — |
