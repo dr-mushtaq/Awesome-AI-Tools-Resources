@@ -663,6 +663,7 @@ Suggested Category: Image Tools |Free|
 | [**✅Rao Edits**](https://raoedits.top/) | AI image generation and photo editing platform for creative projects, social content, and CapCut templates. |Paid|
 | [**✅Canvas**](https://www.canva.com/) | Design and editing platform for images and presentations. |
 | [**✅ThisPersonDoesNotExist**](https://thispersondoesnotexist.com/) | AI-generated photorealistic human faces. |
+| [**✅Images Upscale**](https://www.images-upscale.com/en/image-upscaler) | Browser-based 2x/4x AI image upscaler preserving 32-bit PNG transparency, with batch ZIP export and a free local lossless 300/600 DPI converter. |Freemium|
 | [**✅Fal.ai**](https://fal.ai/) | AI platform for image transformation and enhancement. |
 | [**✅ClearCrowds**](https://www.clearcrowds.com/) | AI photo cleanup editor for removing crowds, objects, shadows, glare, glasses, and product-photo distractions with focused presets. |
 | [**✅photopea**](https://www.photopea.com/) | Free image edit tool|
