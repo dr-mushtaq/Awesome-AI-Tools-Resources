@@ -927,6 +927,7 @@ Suggested Category: Image Tools |Free|
 | [**LogNorm**](https://lognorm.com) | SEO and GEO growth backlog worked by AI agents (Claude Code, Codex, Cursor) via MCP; free plan for 1 website. |
 | [**looot-seo**](https://github.com/loootai/looot-seo) | Self-hosted, MIT-licensed SEO workspace for rank tracking, keyword research, SERP snapshots and backlinks; shows the price of each refresh before it runs. Data is prepaid per call through looot. |Paid|
 | [**AI Visibility Checker**](https://aivisibility.pro/) | See whether ChatGPT, Gemini, Claude and Perplexity recommend your brand, and where they leave you out. |Paid-Free|
+| [**Audra**](https://audra.richexplorer.com/) | Pay-once ($19, no subscription) Mac and Windows app that audits a whole site locally for AI-answer readiness, SEO, speed and accessibility. |Paid|
 </details>
 
 <details> 
