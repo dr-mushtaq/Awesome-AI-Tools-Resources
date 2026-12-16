@@ -730,6 +730,7 @@ Suggested Category: Image Tools |Free|
 | [**Gling.ai**](https://www.gling.ai/) | AI video editing tool for creators. |
 | [**Online Video Cutter**](https://online-video-cutter.com/) | Simple video trimming and cutting tool. |
 | [**Jitter**](https://jitter.video/) | Motion design tool for animated videos. |
+| [**Hookcut**](https://github.com/CancelYourSaas/hookcut-mcp) |Free and open-source MCP server that turns long videos into captioned, branded vertical clips, with an AI assistant choosing the moments and local editing.|Free|
 | [Descript](https://www.descript.com/) | Audio and video editing | Free and Paid |
 | [**Renderforest**](https://www.renderforest.com/) | Video, logo, and website maker. |
 | [**Lumen5**](https://lumen5.com/) | Turn text into video content. |
