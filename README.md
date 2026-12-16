@@ -273,6 +273,25 @@ Star this repo if you find it useful ⭐
 
 </details>
 
+<details> 
+<summary> <h2>📚 Platforms to Make Money </h2> </summary>
+
+| Title/Link | Description |
+|---|---|
+| [**Gumroad**](https://gumroad.com/) | Digital Product Marketplace |
+| [**Stan Store**](https://stan.store/) | Creator Storefront |
+| [**Beacons**](https://beacons.ai/) | Link-in-Bio Storefront |
+| [**Etsy**](https://www.etsy.com/) | Digital Products Marketplace |
+| [**Pinterest**](https://www.pinterest.com/) | Visual Search Engine |
+| [**Instagram Reels**](https://www.instagram.com/) | Short-Form Video Platform |
+| [**TikTok**](https://www.tiktok.com/) | Short-Form Video Platform |
+| [**Substack**](https://substack.com/) | Newsletter & Publishing Platform |
+| [**patreon**](https://www.patreon.com/) | Membership & Creator Subscription Platform |
+
+
+</details>
+
+
 
 <details> 
 <summary> <h2>📚 📌 Journal Finder Tools  </h2> </summary>
