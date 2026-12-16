@@ -756,6 +756,7 @@ Suggested Category: Image Tools |Free|
 | [**Lumen5**](https://lumen5.com/) | Turn text into video content. |
 | [**videos.social**](https://videos.social/?utm_source=dr-mushtaq-awesome-ai-tools&utm_medium=directory&utm_campaign=listing-wave-d) | Turn blogs, PDFs, and prompts into editable faceless videos. Start free — 1 render included. |
 | [**Kapwing**](https://www.kapwing.com/) | Online video editing and content creation platform. |
+| [**Vidmoat**](https://vidmoat.com/?utm_source=dr-mushtaq-awesome-ai-tools&utm_medium=directories-bot&utm_campaign=2026-12-16-pm) | Browser video editor with a built-in AI agent: describe the edit and it adds captions, colour, music and voiceover on an editable timeline. | Free and Paid |
 | [**Canvas**](https://www.canva.com/) | (Also supports video creation and editing.) |
 | [**CapCut**](https://www.capcut.com/) | Free video editor from ByteDance. |Free|
 | [**MotionCasa**](https://motioncasa.com/) | Turns a set of real estate listing photos into a video with generated camera motion for property marketing. |Paid|
