@@ -700,6 +700,7 @@ Star this repo if you find it useful ⭐
 |---|---|---|
 | [**✅Un AI My Text**](https://unaimytext.com/) | Turn AI-generated text into natural, human-like writing with our top Humanize AI tool.|Free|
 | [**✅Stealth Writer**](https://stealthwriter.ai/) | It is an AI tool that rewrites AI generated text into natural, human likecontent to reduce detection. |Paid-Unpaid|
+| [**Free AI Humanizer**](https://free-ai-humanizer.web-free.site/) | Free browser tool that rewrites AI-generated text to sound more natural, with tone options and a live word counter; rule-based, no sign-up. |Free|
 </details>
 
 <details> 
