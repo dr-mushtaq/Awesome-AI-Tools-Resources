@@ -540,7 +540,61 @@ Star this repo if you find it useful ⭐
 | [49. Internet Archive](https://archive.org/) | Archived books, films, software, and digital resources. |
 | [50. arXiv](https://arxiv.org/) | Access academic research papers and preprints. |
 | [51.AI learning hub by Microsoft](https://learn.microsoft.com/en-us/ai/?wt.mc_id=studentamb_693885&tabs=business-technical-leader) | Access academic research papers and preprints. |
-
+## 1. Free University Courses
+1. [Open Learning Library – MIT](https://openlearninglibrary.mit.edu/) → Free self-paced MIT courses with exercises.
+2. [Harvard Online](https://pll.harvard.edu/) → Harvard's catalog of free online courses.
+3. [Harvard Justice Course](https://justiceharvard.org/) → Michael Sandel's famous Harvard Justice course.
+4. [Stanford Free Courses](https://online.stanford.edu/free-courses) → Stanford's free online courses and lectures.
+5. [Stanford CS229](https://cs229.stanford.edu/) → Stanford's machine learning course materials.
+6. [The Missing Semester – MIT](https://missing.csail.mit.edu/) → MIT's missing semester of computer skills.
+7. [UC Irvine OpenCourseWare](https://ocw.uci.edu/) → UC Irvine courses with full lectures.
+8. [Data 8 – UC Berkeley](https://data8.org/) → Berkeley's introductory data science course, available online.
+9. [Gilbert Strang's Mathematics Resources](https://math.mit.edu/~gs) → Linear algebra lectures and notes.
+10. [Marginal Revolution University](https://mru.org/) → Free economics courses in short videos.
+## 2. Audit a MOOC for Free
+11. [Coursera](https://coursera.org/) → University courses, many available to audit for free.
+12. [edX](https://edx.org/) → Harvard and MIT courses with free audit options.
+13. [FutureLearn](https://futurelearn.com/) → UK university courses, including short courses.
+14. [MOOC.fi](https://mooc.fi/) → University of Helsinki's free online courses.
+15. [openHPI](https://open.hpi.de/) → Free technology courses from Germany's Hasso Plattner Institute.
+16. [Kadenze](https://kadenze.com/) → Art, music, and creative technology courses.
+17. [FUN MOOC](https://fun-mooc.fr/) → Free courses from French universities.
+18. [Edraak](https://edraak.org/) → Free university courses in Arabic.
+19. [Federica Web Learning](https://federica.eu/) → Free courses from the University of Naples.
+20. [Complexity Explorer](https://complexityexplorer.org/) → Santa Fe Institute courses on complex systems.
+## 3. Free University Textbooks
+21. [Open Textbook Library](https://open.umn.edu/opentextbooks) → Library of free peer-reviewed textbooks.
+22. [OAPEN](https://oapen.org/) → Thousands of open-access academic books.
+23. [BCcampus Open Collection](https://collection.bccampus.ca/) → Free textbooks used in Canadian colleges.
+24. [Milne Open Textbooks](https://milneopentextbooks.org/) → SUNY's free peer-reviewed textbooks.
+25. [Linear Algebra Done Right](https://linear.axler.net/) → Free linear algebra textbook by its author.
+26. [Active Calculus](https://activecalculus.org/) → Free active-learning calculus textbook.
+27. [An Introduction to Statistical Learning](https://statlearning.com/) → Classic statistical learning book, available free.
+28. [Book of Proof](https://richardhammack.github.io/BookOfProof) → Free textbook on writing mathematical proofs.
+29. [ProbabilityCourse.com](https://probabilitycourse.com/) → Complete probability and statistics course.
+30. [Mathematics for Machine Learning](https://mml-book.github.io/) → Free mathematics textbook for machine learning.
+## 4. Lectures Worth Bingeing
+31. [LSE Player](https://lse.ac.uk/lse-player) → LSE public lectures in video and podcast formats.
+32. [Nobel Prize](https://nobelprize.org/) → Nobel lectures by the laureates themselves.
+33. [Royal Society](https://royalsociety.org/) → Science talks from the Royal Society.
+34. [Stanford eCorner](https://stvp.stanford.edu/ecorner) → Stanford talks from founders and investors.
+35. [World Science U](https://worldscienceu.com/) → Physics courses taught by Brian Greene.
+36. [Institute for Advanced Study](https://ias.edu/video) → Lectures from Princeton's Institute for Advanced Study.
+37. [VideoLectures.NET](https://videolectures.net/) → Thousands of recorded academic lectures.
+38. [Simons Institute](https://simons.berkeley.edu/) → Berkeley talks on the theory of computing.
+39. [Perimeter Institute Recorded Seminar Archive](https://pirsa.org/) → Physics lecture archive from the Perimeter Institute.
+40. [Academic Earth](https://academicearth.org/) → Free university lectures organized by subject.
+## 5. Study Like a Researcher
+41. [Anki](https://apps.ankiweb.net/) → Flashcards that schedule your reviews automatically.
+42. [ZoteroBib](https://zbib.org/) → Generate instant citations and bibliographies.
+43. [Hypothesis](https://hypothes.is/) → Annotate and highlight any web page.
+44. [Internet Archive Scholar](https://scholar.archive.org/) → Search millions of free research papers.
+45. [ERIC](https://eric.ed.gov/) → Free database of education research.
+46. [Connected Papers](https://connectedpapers.com/) → Visual maps of related research papers.
+47. [ResearchRabbit](https://researchrabbit.ai/) → Discover and track research papers.
+48. [Semantic Scholar](https://semanticscholar.org/) → Search across millions of academic papers.
+49. [Overleaf](https://overleaf.com/) → Write and collaborate on LaTeX research papers in your browser.
+50. [BASE](https://base-search.net/) → Search engine for open-access research.
 
 </details>
 
