@@ -949,6 +949,7 @@ Suggested Category: Image Tools |Free|
 | [**looot-seo**](https://github.com/loootai/looot-seo) | Self-hosted, MIT-licensed SEO workspace for rank tracking, keyword research, SERP snapshots and backlinks; shows the price of each refresh before it runs. Data is prepaid per call through looot. |Paid|
 | [**AI Visibility Checker**](https://aivisibility.pro/) | See whether ChatGPT, Gemini, Claude and Perplexity recommend your brand, and where they leave you out. |Paid-Free|
 | [**Audra**](https://audra.richexplorer.com/) | Pay-once ($19, no subscription) Mac and Windows app that audits a whole site locally for AI-answer readiness, SEO, speed and accessibility. |Paid|
+| [**MaxGrowth AI Crawler Checker**](https://maxgrowth.ai/en/research/ai-crawler-checker.html) | Free no-signup checker for 22 AI search and training crawlers (robots.txt + llms.txt + sitemap.xml), paired with an MIT Python CLI and a 6-engine Western & China AI brand visibility test (ChatGPT, Gemini, Perplexity, Doubao, Qwen, DeepSeek). |Free|
 </details>
 
 <details> 
