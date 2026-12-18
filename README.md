@@ -1065,6 +1065,7 @@ Suggested Category: Image Tools |Free|
 | [**✅8-Harper**](https://writewithharper.com/)|  The Free Grammar Checker That Respects Your Privacy  |
 | [**✅9-edpuzzle**](https://edpuzzle.com/)|  Edpuzzle is an educational platform that allows teachers to turn ordinary videos into interactive lessons by adding questions, voiceovers, and notes  |
 | [**✅10-ModuMath**](https://math.hjinlabs.com/#/)|  Students can photograph or type a math problem, read the difficult step, and practice on a similar question  |
+| [**✅11-JLPT Read**](https://jlptread.com/jlpt-reading) | Japanese graded reading platform (JLPT N5–N1) with sentence audio, furigana converter, KanjiVG stroke animations, and free printable PDF worksheets (Freemium: all standalone tools free without login). |
 </details>
 </details>
 </details>
