@@ -488,6 +488,7 @@ Star this repo if you find it useful ⭐
 | [48. Suno](https://suno.com/) | Create AI-generated songs and music from text prompts. |
 | [**BeatMusic**](https://beatmusic.ai/) | AI music generator that turns a mood, style or your lyrics into original songs with vocals. |
 | [**Mubert**](https://mubert.ai/) | AI Music Generator that turns a text prompt into a full royalty-free track in seconds. |
+| [**TinyMusic**](https://tinymusic.ai) | AI song generator that turns text prompts or lyrics into full songs with vocals or instrumentals. | AI Music, Free, Web |
 | [49. Excalidraw](https://excalidraw.com/) | Create free, hand-drawn-style diagrams and visual explanations. |
 | [50. Google Labs](https://labs.google/) | Explore Google's latest AI experiments and emerging technologies. |
 | [1. MIT OpenCourseWare](https://ocw.mit.edu/) | MIT's course materials, free. |
