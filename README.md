@@ -398,6 +398,7 @@ Star this repo if you find it useful ⭐
 | [**OpenRouter**](https://openrouter.ai/) | One API, hundreds of models | Free |
 | [**Ollama**](https://ollama.com/) | Run open models on your own laptop | Free |
 | [**Epoch AI**](https://epoch.ai/) | Hard data on where AI is heading | Free |
+| [**SealedIn MCP**](https://sealedin.ai/mcp) | Discover models and pricing for a privacy-focused AI router without registration, including uncensored models and abliterated routes. | Free discovery; paid inference |
 
 </details>
 
