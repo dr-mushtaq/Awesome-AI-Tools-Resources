@@ -915,6 +915,7 @@ Suggested Category: Image Tools |Free|
 | **✅Whisper (OpenAI)** | Free, open-source speech recognition |Free|
 | **✅Rev**| Professional transcription service |
 | **✅Sonix**|Automatic transcription and translation|
+| [**HeavyToolz Text-to-Speech**](https://heavytoolz.com/tools/text-to-speech) | Free text-to-speech with 10 US/UK voices and MP3 download, with no sign-up. `Text to Speech, Web, Free` | Free |
 | [**EveryApp Text to Speech**](https://everyapp.pro/text-to-speech) | Paste text, pick one of six natural English voices and download the speech as an MP3; free up to 1,000 characters. `Text to Speech, Web, Freemium` |Freemium|
 </details>
 
