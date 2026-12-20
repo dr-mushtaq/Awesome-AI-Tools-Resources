@@ -630,6 +630,7 @@ Star this repo if you find it useful ⭐
 |---|---|---|----|
 | [**✅pdf24**](https://tools.pdf24.org/en/extract-pdf-pages) |extract specific page from pdf files|
 | [**EveryApp PDF tools**](https://everyapp.pro/pdf-tools) | Free browser tools to merge, split, compress, convert, sign and edit PDF files, part of a 300+ tool collection. `PDF, Web, Free Tier` |Free|
+| [**ReadHandwriting**](https://readhandwriting.com/) | Batch handwritten PDF/image sets (10–100 pages) into one editable `.docx` with `[unclear]` markers and 24h edge image deletion. `OCR, PDF, Web, Freemium` |Freemium|
 </details>
 
 <details> 
