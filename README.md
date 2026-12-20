@@ -608,6 +608,7 @@ Star this repo if you find it useful ⭐
 | [**✅Canava Magic Studio**](https://www.canva.com/magic/?msockid=2542a2661bba61a702b4b7c51a616059) | Canva's AI suite (Magic Write, Magic Design, Magic Edit…)|
 | [**objekto.io**](https://objekto.io/en) | Describe an object in a few words, a photo or a sketch: AI designs a print-ready multi-part 3D model, then it is 3D printed and delivered (France only for now). `Design, 3D, Web, Freemium` |
 | [**EveryApp AI 3D Model Generator**](https://everyapp.pro/ai-3d-model-generator) | Describe an object or upload a picture and get a textured 3D model to download as GLB, OBJ or STL for games, AR and 3D printing. `Design, 3D, Web, Freemium` |
+| [**to3dmodel**](https://to3dmodel.com/) | Convert a drawing or product photo into a 3D model and download it as an STL or GLB file. `Design, 3D, Web, Freemium` |
 | [**EveryApp AI 3D World Generator**](https://everyapp.pro/ai-3d-world-generator) | Describe a place or start from a photo and get an explorable gaussian-splat 3D world, downloadable as SPZ or PLY for Blender and game engines. `Design, 3D, Web, Freemium` |
 | [**EveryApp 3D Scene Editor**](https://everyapp.pro/3d-scene-editor) | Build a 3D scene in the browser, frame it with a camera and turn it into an AI picture that keeps your layout. `Design, 3D, Web, Freemium` |
 | [**DESIGN:OS Studio**](https://jangtrinh.github.io/design-os-studio/) | Free native design app that opens and saves .fig files and ships a local MCP server, so a coding agent can inspect and edit the open file. `Design, MCP, Desktop, Free` |
