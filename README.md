@@ -748,6 +748,7 @@ Suggested Category: Image Tools |Free|
 | [**✅Imagen 4**](https://labs.google/fx/tools/image-fx) | for your everyday image needs. It's close to GPT-4o on benchmarks, creates images faster, and you can run it for free at gemini.google.com and in products like Image FX and Whisk. |
 | [**✅Adobe Firefly**](https://firefly.adobe.com/) | Free monthly generative credits, no card required to start. |Free/Paid|
 | [**✅Remove.bg**](https://www.remove.bg/) | Free background removal, no watermark on standard resolution. |Free/Paid|
+| [**Ace Data Cloud Studio**](https://studio.acedata.cloud/) | Generate an image draft from a supplied product photo and package the workflow in a branded browser workspace for customer trials. | Usage-based |
 | [**✅Krea AI**](https://www.krea.ai/) | Free tier for real-time AI image generation. |Free/Paid|
 | [**✅Microsoft Designer**](https://designer.microsoft.com/) | Free, uses DALL·E under the hood, no separate subscription. |Free|
 | [**✅Ideogram**](https://ideogram.ai/) | Free daily credits, especially strong at generating readable text inside images. |Free/Paid|
