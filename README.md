@@ -606,6 +606,7 @@ Star this repo if you find it useful ⭐
 | Title/Link | Description |
 |---|---|
 | [**✅Canava Magic Studio**](https://www.canva.com/magic/?msockid=2542a2661bba61a702b4b7c51a616059) | Canva's AI suite (Magic Write, Magic Design, Magic Edit…)|
+| [**CarveRelief**](https://carverelief.com/image-to-stl) | Convert a photo or sketch into a flat-backed relief STL with adjustable width, base thickness and relief depth. `Design, 3D, Web, Freemium` |
 | [**objekto.io**](https://objekto.io/en) | Describe an object in a few words, a photo or a sketch: AI designs a print-ready multi-part 3D model, then it is 3D printed and delivered (France only for now). `Design, 3D, Web, Freemium` |
 | [**EveryApp AI 3D Model Generator**](https://everyapp.pro/ai-3d-model-generator) | Describe an object or upload a picture and get a textured 3D model to download as GLB, OBJ or STL for games, AR and 3D printing. `Design, 3D, Web, Freemium` |
 | [**EveryApp AI 3D World Generator**](https://everyapp.pro/ai-3d-world-generator) | Describe a place or start from a photo and get an explorable gaussian-splat 3D world, downloadable as SPZ or PLY for Blender and game engines. `Design, 3D, Web, Freemium` |
