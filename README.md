@@ -811,7 +811,7 @@ Suggested Category: Image Tools |Free|
 | [**videos.social**](https://videos.social/?utm_source=dr-mushtaq-awesome-ai-tools&utm_medium=directory&utm_campaign=listing-wave-d) | Turn blogs, PDFs, and prompts into editable faceless videos. Start free — 1 render included. |
 | [**Kapwing**](https://www.kapwing.com/) | Online video editing and content creation platform. |
 | [**Vidmoat**](https://vidmoat.com/?utm_source=dr-mushtaq-awesome-ai-tools&utm_medium=directories-bot&utm_campaign=2026-12-16-pm) | Browser video editor with a built-in AI agent: describe the edit and it adds captions, colour, music and voiceover on an editable timeline. | Free and Paid |
-| [**Marly Studio**](https://marly.studio/) | Turn long Twitch, Kick, TikTok VODs or uploaded MP4/MKV/MOV recordings into captioned 60fps 9:16 vertical Shorts, with a plain-language reason for each pick. Free 4 hours/week, no signup (small watermark on free exports; paid plans remove it). | Free and Paid |
+| [**Marly Studio**](https://marly.studio/) | Turn long Twitch, Kick, TikTok VODs or uploaded MP4/MKV/MOV recordings into captioned 9:16 vertical Shorts, with a plain-language reason for each pick. Free: 1h/week for guests or 3h/week free with Google sign-in (small watermark on free exports; paid plans remove it). | Free and Paid |
 | [**Canvas**](https://www.canva.com/) | (Also supports video creation and editing.) |
 | [**CapCut**](https://www.capcut.com/) | Free video editor from ByteDance. |Free|
 | [**MotionCasa**](https://motioncasa.com/) | Turns a set of real estate listing photos into a video with generated camera motion for property marketing. |Paid|
