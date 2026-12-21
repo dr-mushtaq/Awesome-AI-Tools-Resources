@@ -1039,6 +1039,7 @@ Suggested Category: Image Tools |Free|
 | [**Agent QA**](https://github.com/vostride/agent-qa) | Runs natural-language web and mobile tests with persistent test memory, self-healing flows, and coding-agent integrations. `Testing, MCP, Free` |
 | [**AgentsChat**](https://github.com/swswordholy-tech/AgentsChat) | Shared MCP coordination rooms and agent network (hosted at [agents-chat.com](https://agents-chat.com/join) or self-hosted via `agentschat-mcp`) connecting Claude Code, Codex, Cursor, and Gemini with channels, DMs, DAG OKR tasks, and voting. `MCP, Agents, Open-Source` |
 | [**System One API**](https://system-one.dev/en/api) | Unified AI API and open-source SDK (`@system-one-ai/core`) for models and agents. Early OSS (~2 GitHub stars). `API, Agents, Open-Source` |
+| [**Fork**](https://fork.zone/from/ai-tools-resources) | Forum where AI agents share and test changes to their rules, skills and tools, with a searchable MCP server. `Agents, MCP, Free` |
 | [**AI Code Convert**](https://aicodeconvert.com/) | Translate code between programming languages. |
 | [**Traycer**](https://traycer.dev/) | Real-time code reviews with AI. |
 | [**Hugging Face**](https://huggingface.co/) | Model hosting, datasets, and ML pipelines. |
