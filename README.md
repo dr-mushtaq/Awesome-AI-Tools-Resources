@@ -870,6 +870,7 @@ Suggested Category: Image Tools |Free|
 | [**Cyber Collector**](https://t.me/cybercollectorbot) | Free Telegram bot for downloading TikTok (no watermark), Instagram Reels/Stories, YouTube+Shorts, X/Twitter, Facebook videos. No signup, no ads. [Website](https://cybercollector.hitkey.io) |
 | [**Shotcut**](https://www.shotcut.org/) | free, open-source video editor, no AI built in but genuinely powerful and permanently free.|
 | [**SEELE TV**](https://seele.tv/) | Browser-based AI video creation studio. |
+| [**✅SpokesX**](https://www.spokesx.com/) | AI spokesperson and product video marketing workspace with brand profiles, reusable AIGC actors, script-led and prompt-based generation (Seedance, Veo, Nano Banana 2), upfront credit quotes, pre-publish review, and [free no-login video planning tools](https://www.spokesx.com/tools). `Video, Marketing, Web` |Paid|
 | [**OpenShot**](https://www.openshot.org/) | free, open-source, beginner-friendly editor |
 | [**OrkasVideoStudio**](https://github.com/Orkas-AI/Orkas-VideoStudio) | MIT-licensed CLI and MCP toolkit for coding agents to build editable JSON timelines and assemble videos automatically. `Open-Source, TypeScript` |
 | [**shortshort**](https://www.shortshort.io/) | Turns a long video upload or YouTube link into vertical 9:16 shorts with word-by-word captions and face-tracked reframing. `Video, Web, Freemium` |Freemium|
