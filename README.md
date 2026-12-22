@@ -738,6 +738,7 @@ Suggested Category: Image Tools |Free|
 | [**✅YingTu**](https://yingtu.ai/en) | Browser playground for testing AI image and video routes, prompts, reference inputs, sizes, and downloadable outputs. |
 | [**✅MimicBrush**](https://mimicbrush.com/) | Edit and mimic styles in images. |
 | [**✅Make Me A Zombie**](https://makemeazombie.com/) | Turns your photo into a zombie character. |Free|
+| [**Pixmint**](https://pixmint.ai/image-to-image) | Change a photo’s background with a text prompt while using the original image to guide the subject’s appearance. `Design, Web, Credits` |
 | [**✅Rao Edits**](https://raoedits.top/) | AI image generation and photo editing platform for creative projects, social content, and CapCut templates. |Paid|
 | [**✅Canvas**](https://www.canva.com/) | Design and editing platform for images and presentations. |
 | [**✅ThisPersonDoesNotExist**](https://thispersondoesnotexist.com/) | AI-generated photorealistic human faces. |
