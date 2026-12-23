@@ -616,6 +616,7 @@ Star this repo if you find it useful ⭐
 | [**EveryApp 3D Scene Editor**](https://everyapp.pro/3d-scene-editor) | Build a 3D scene in the browser, frame it with a camera and turn it into an AI picture that keeps your layout. `Design, 3D, Web, Freemium` |
 | [**DESIGN:OS Studio**](https://jangtrinh.github.io/design-os-studio/) | Free native design app that opens and saves .fig files and ships a local MCP server, so a coding agent can inspect and edit the open file. `Design, MCP, Desktop, Free` |
 | [**Hang a Masterpiece**](https://hangamasterpiece.com/your-room) | Upload a photo of your room: AI suggests public-domain paintings, sizes, frames and gallery-wall layouts to scale, then prints them framed to order. `Design, Art, Web, Freemium` |
+| [**Refto**](https://refto.one/) | Mac library for design references: images, videos, PDFs and web pages, searchable by what they show, with AI models that run on the Mac. `Design, Mac, Paid, 15-day trial` |
 </details>
 
 <details> 
