@@ -642,6 +642,7 @@ Star this repo if you find it useful ⭐
 | Title/Link | Description |
 |---|---|
 | [**✅Awesome AI Tools by Toolkitly**](https://github.com/ToolkitlyAI/awesome-ai-tools/tree/master) | chrom extension|
+| [**Awesome AI Startups**](https://github.com/nowork-studio/awesome-ai-startups) | Curated open-source directory of indie-built AI startups, open to free pull request submissions. |
 | 1 | [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) | MIT-licensed MCP servers (keyless hosted docs + Ed25519 prepaid spend, zero crypto-withdrawal endpoints) and OpenAPI 3.0.3 for AI agent virtual Visa/MC cards, 150+ country travel eSIMs, and 20,000+ gift cards | [Docs](https://api-docs.imbawallet.com/agent) | — |
 
 </details>
