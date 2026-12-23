@@ -396,6 +396,7 @@ Star this repo if you find it useful ⭐
 | [**Hugging Face**](https://huggingface.co/) | The GitHub of AI models and datasets | Free |
 | [**LMArena**](https://lmarena.ai/) | Models battle, humans vote | Free |
 | [**Artificial Analysis**](https://artificialanalysis.ai/) | Speed, price and quality side by side | Free |
+| [**MixAI**](https://imixai.xyz/pricing) | Compare API prices for text and image models | Paid |
 | [**OpenRouter**](https://openrouter.ai/) | One API, hundreds of models | Free |
 | [**Ollama**](https://ollama.com/) | Run open models on your own laptop | Free |
 | [**Epoch AI**](https://epoch.ai/) | Hard data on where AI is heading | Free |
