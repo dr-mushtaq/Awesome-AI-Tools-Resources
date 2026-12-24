@@ -247,6 +247,7 @@ Star this repo if you find it useful ⭐
 | [**Poe**](https://poe.com/) | Multi-AI platform enabling access to various models. | Multi-Model, Chatbot, Free/Paid |
 |[**Seb AI**](https://sebaioffical.lovable.app)|AI assistant for chat, code and images.|Chatbot, Free|
 | [**Meimaobing**](https://meimaobing.ai/) | AI chat hub and API gateway with one key for 31+ models, compatible with OpenAI and Anthropic APIs. | Multi-Model, API Gateway, Free Trial Credit, Paid |
+| [**Fruit AI Relay**](https://www.cscxigua.com/) | Pay-as-you-go API relay: one key for Claude, GPT, Gemini and DeepSeek; OpenAI and Anthropic compatible, prepaid per-token billing. | Multi-Model, API Gateway, Paid |
 | [**Groq**](https://groq.com/) | High-performance inference for LLMs. |Inference, Developer Tools, Free|
 | [**Hugging Face**](https://huggingface.co/) | Hub for AI models, datasets, and ML tools. |Open-Source, Models, Hosting |
 | [**Mistral Chat**](https://chat.mistral.ai/) | Chatbot powered by Mistral models. |Chatbot, Free, Mistral |
