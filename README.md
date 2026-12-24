@@ -692,6 +692,7 @@ Star this repo if you find it useful ⭐
 | [**✅ChatSequel**](https://chromewebstore.google.com/detail/chatsequel-chatgpt-auto-c/cdkihfdcmchokmfbpeglffiiknmmjdcj) |ChatSequel is a Chrome extension that automatically continues ChatGPT responses after a user-configurable delay.|
 | [**✅ Browsevo**](https://browsevo.com/) |Optional on-device AI summarizes, compares and answers questions about saved sources with citations on supported Chrome installations; also organizes tabs.|
 | [**✅TextFold⭐**](https://github.com/chenxiachan/textfold) |browser extension transfers the page you are reading to TextFold..|
+| [**✅ ConvoExport**](https://microsoftedge.microsoft.com/addons/detail/akkapiafnelednmcejjeihoggdccbhle) |Export ChatGPT/Claude/Gemini conversations to Markdown, HTML, or PDF locally in the browser; no account, no upload. Free tier plus one-time Pro. Tags: `AI Chat, Export, Edge, Free` |
 </details>
 
 <details> 
