@@ -1062,6 +1062,7 @@ Suggested Category: Image Tools |Free|
 | [**zencoder**](https://zencoder.ai/download) | Latest ML papers with linked code. |
 | [**Verre**](https://github.com/EveningStudy/verre) | Lightweight (~14 MB) open-source native Rust + Tauri 2 desktop and headless web (verre serve) client that unifies 22 official coding-agent CLIs (Claude Code, Codex, Devin, Kiro, Antigravity, Gemini CLI, DeepSeek, OpenCode, Pi) in one window with zero system-prompt or MCP injection, raw JSON wire logs, read-only cross-tool history search, side-by-side linked child sessions, LAN/Tailscale mobile approvals, and local offline voice input. MIT licensed, 8 UI languages (EN/ZH/JA/KO/DE/ES/FR). |
 | [**AI Panel**](https://github.com/ai-dashboad/ai-panel) | MIT-licensed self-hosted AI API gateway in Go and React with OpenAI and Anthropic compatibility, key-pool failover, and prepaid billing. `Open Source, Self-Hosted, API Gateway` |
+| [**QCode**](https://qcode.cc) | Independent API service for AI coding tools such as Claude Code and Codex CLI; one key for Anthropic Messages and OpenAI-compatible endpoints. `API, Coding, Paid` |
 </details>
 
 <details> 
