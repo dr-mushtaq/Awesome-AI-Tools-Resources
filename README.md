@@ -404,6 +404,7 @@ Star this repo if you find it useful ⭐
 | [**Artificial Analysis**](https://artificialanalysis.ai/) | Speed, price and quality side by side | Free |
 | [**MixAI**](https://imixai.xyz/pricing) | Compare API prices for text and image models | Paid |
 | [**OpenRouter**](https://openrouter.ai/) | One API, hundreds of models | Free |
+| [**MartLLM**](https://martllm.com/) | Compare 1,400+ models by price, then run the pick on one API | Paid |
 | [**Ollama**](https://ollama.com/) | Run open models on your own laptop | Free |
 | [**Epoch AI**](https://epoch.ai/) | Hard data on where AI is heading | Free |
 
