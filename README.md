@@ -887,6 +887,7 @@ Suggested Category: Image Tools |Free|
 | [**EveryApp AI Video Generator**](https://everyapp.pro/ai-video-generator) | Describe a scene and get a 4 to 15 second clip with motion and sound from nine models, including Kling 3.0, Veo 3.1 and Seedance 2.0. `Video, Web, Freemium` |Freemium|
 | [**Wan2.2**](https://github.com/Wan-Video/Wan2.2) | Wan: Open and Advanced Large-Scale Video Generative Models |Freemium|
 | [**BeatMV**](https://beatmv.ai/) | AI music video generator that turns any song or MP3 into a beat-synced video. |
+| [**AICar Video**](https://aicarvideo.com) | Turns a car dealer's listing photos into a roughly 20-second vertical video for the listing and social posts. | Free sample, then paid |
 </details>
 
 <details>
