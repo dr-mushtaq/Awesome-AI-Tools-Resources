@@ -269,7 +269,7 @@ Star this repo if you find it useful ⭐
 | [**✅kimi**](https://www.kimi.com/) | AI assistant known for long-context reading and reasoning. Works in the browser with no install, and can handle large document uploads.. |Search, Chatbot, Free |
 | [**EveryApp AI tools**](https://everyapp.pro/collections/ai-tools) | Chat with Claude, GPT and Gemini, generate and edit images, video and 3D models, and upscale, subtitle, dub and translate, in one place. | Multi-Model, Chatbot, Web, Freemium |
 | [**AutoCat**](https://autocatsol.com) | Free Solana desk: 176 tools that read token risk, holder concentration and pool depth from public on-chain data, read-only, no wallet connect | Solana, Crypto, Free, Web |
-| [**WAR ROOM**](https://getwarroom.vercel.app) | AI VP directs AI departments for solo founders; CEO approves spending and publishing. Site shows a Simulated demo. | Paid, AI Agents, Business |
+| [**WAR ROOM**](https://getwarroom.vercel.app) | AI VP directs AI departments for solo founders; CEO approves spending and publishing. AI-generated content; site shows a Simulated demo. | Paid, AI Agents, Business |
 </details>
 
 <details> 
