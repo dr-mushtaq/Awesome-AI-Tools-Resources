@@ -269,6 +269,7 @@ Star this repo if you find it useful ⭐
 | [**✅kimi**](https://www.kimi.com/) | AI assistant known for long-context reading and reasoning. Works in the browser with no install, and can handle large document uploads.. |Search, Chatbot, Free |
 | [**EveryApp AI tools**](https://everyapp.pro/collections/ai-tools) | Chat with Claude, GPT and Gemini, generate and edit images, video and 3D models, and upscale, subtitle, dub and translate, in one place. | Multi-Model, Chatbot, Web, Freemium |
 | [**AutoCat**](https://autocatsol.com) | Free Solana desk: 176 tools that read token risk, holder concentration and pool depth from public on-chain data, read-only, no wallet connect | Solana, Crypto, Free, Web |
+| [**Unhidea Research MCP**](https://unhidea.com/en/mcp) | Strictly read-only remote Streamable HTTP MCP v2.0 server (11 tools, 8 prompts, OAuth 2.0 + PKCE) for institutional equity research commentary, cross-bank briefings, live market flash, calendars, U.S. Congress trades, and SPX options risk. | Finance, Remote MCP, OAuth, Research |
 </details>
 
 <details> 
