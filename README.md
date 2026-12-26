@@ -1405,6 +1405,7 @@ Suggested Category: Image Tools |Free|
 | [**✅Rasa**](https://rasa.com/) | Open-source framework for building contextual AI assistants with natural language understanding and voice capabilities. | Open-Source, Free |
 | [**✅Dialogflow**](https://cloud.google.com/dialogflow) | Google's conversational AI platform for building voice and text agents with NLU and multi-channel deployment. | Free/Paid |
 | [**✅CareJobs.Now**](https://carejobs.now) | Free AI job search for US healthcare workers: describe the job in plain words and it matches 170,000+ hospital and clinic jobs with posted pay |
+| [**60db**](https://60db.ai/) | Voice AI API for text-to-speech in 30 languages with 500+ voices, speech-to-text in 39 languages, voice cloning and a remote MCP server for AI agents. | Free tier, Paid, API, MCP |
 
 </details>
 
