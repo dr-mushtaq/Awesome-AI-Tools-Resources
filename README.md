@@ -249,6 +249,7 @@ Star this repo if you find it useful ⭐
 | [**Meimaobing**](https://meimaobing.ai/) | AI chat hub and API gateway with one key for 31+ models, compatible with OpenAI and Anthropic APIs. | Multi-Model, API Gateway, Free Trial Credit, Paid |
 | [**Groq**](https://groq.com/) | High-performance inference for LLMs. |Inference, Developer Tools, Free|
 | [**Hugging Face**](https://huggingface.co/) | Hub for AI models, datasets, and ML tools. |Open-Source, Models, Hosting |
+| [**LobbyClip**](https://www.lobbyclip.com/) | Create short Hotel Lobby-style duo videos from two photos of friends, couples or pets, with pay-per-video MP4 downloads. | Paid, Web, Video |
 | [**Mistral Chat**](https://chat.mistral.ai/) | Chatbot powered by Mistral models. |Chatbot, Free, Mistral |
 | [**Hinge MCP**](https://f0rr0.github.io/hinge-mcp/) | Connects Hinge to Claude for feedback on profiles, reply drafts in your own voice, and conversation review. | Dating Assistant, Free, Local MCP |
 | [**Eventtia MCP**](https://www.eventtia.com/mcp-server/) | Official remote MCP server to manage Eventtia events, attendees, registrations, agendas, check-ins and payments from any AI assistant. | Event Management, Remote MCP, OAuth, Requires Eventtia account |
