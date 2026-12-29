@@ -255,7 +255,12 @@ Star this repo if you find it useful ⭐
 | [**B2B Influencers MCP**](https://b2binfluencer.marketing/for-agents/) | Find newsletters, podcasts and creators by topic and review past sponsors through a read-only AI assistant connection. | Marketing Research, Remote MCP, Free, No API Key |
 | [**Improvado MCP**](https://improvado.io/docs-section-topic/improvado-mcp) | Hosted MCP server for querying advertising and analytics data connected to an Improvado workspace. Uses Streamable HTTP and OAuth. | Marketing Analytics, Remote MCP, OAuth, Requires Improvado account |
 | [**Lead Scorer MCP**](https://lead-scorer.com/mcp-server) | Connects AI assistants to a B2B workspace for monitoring posts and comments, scheduling approved LinkedIn content, and qualifying prospects. | Marketing, CRM, Remote MCP, OAuth, Free Tier |
+| [**Autotouch AI**](https://www.autotouch.ai) | AI-native B2B sales agent and outbound automation platform that researches accounts, enriches contacts, drafts email and LinkedIn outreach with human-in-the-loop approval before it goes out, syncs HubSpot/Salesforce, and provides an official MCP server. | Sales, AI Agents, B2B SaaS, Remote MCP, Paid |
+| [**Cue by Sophon**](https://heycue.io/) | Voice-first AI desktop workspace for macOS and Windows combining dictation, bot-free meeting notes, cross-app workflows, and optional on-device Gemma 4 support (featured in Google DeepMind Gemmaverse). | Voice AI, Meeting Notes, Desktop, Freemium |
+| [**Cue Office**](https://cueoffice.ai/) | Cross-platform Windows & macOS desktop office suite for local DOCX, XLSX, PPTX, and PDF viewing with AI document workflows and open MIT OOXML/PDF redaction verification tools. | Office Suite, PDF, Productivity, Desktop |
+| [**PDF AI: Podcast, Notes & Visual Digest**](https://sophoninc.com/pdf-ai) | Turns PDFs, slides, and reading notes into two-host AI audio podcasts, mind maps, and interactive study Q&A on iOS and Android (1M+ installs on Google Play). | PDF, AI Podcast, Study Notes, Mobile |
 | [**Health Vietnam MCP**](https://healthvietnam.com/en/ai-agent) | Free zero-auth Remote Streamable HTTP MCP server, 5 installable `SKILL.md` skills, and 41 browser-private clinical calculators across 8 languages. | Healthcare, Remote MCP, Skills, Free |
+| [**AI Fusion One**](https://theaiworldnetwork.com/docs) | Remote MCP server and REST API with sourced data checks for AI agents: SEC filings, email validation, website security checks, currency and unit conversion. | Data API, Remote MCP, REST API, x402, Pay Per Call |
 | [**All AI Data API**](https://allai-api.allaihq.workers.dev/) | Remote MCP server and REST API with 1,385+ data and utility tools for AI agents: PDF/Word documents, invoices, calculators, converters and public data. | Developer Tools, Remote MCP, REST API, Free Trial, Pay Per Call |
 | [**Alfred Please MCP**](https://alfredplease.app/guides/connect-saved-posts-to-claude-and-chatgpt-mcp) | Hosted Remote Streamable HTTP MCP server (5 tools, OAuth 2.1) for searching saved X threads, web articles, and spoken Instagram Reel transcripts from Claude, ChatGPT, and Codex; includes an open Public Library without signup and invite-only personal vaults (free during beta). | Bookmarks, Remote MCP, OAuth, Invite-only Beta |
 | [**Pi (Inflection AI)**](https://heypi.com/) | Personalized AI chatbot assistant. |Personal Assistant, Free |
@@ -617,6 +622,7 @@ Star this repo if you find it useful ⭐
 | [**EveryApp 3D Scene Editor**](https://everyapp.pro/3d-scene-editor) | Build a 3D scene in the browser, frame it with a camera and turn it into an AI picture that keeps your layout. `Design, 3D, Web, Freemium` |
 | [**DESIGN:OS Studio**](https://jangtrinh.github.io/design-os-studio/) | Free native design app that opens and saves .fig files and ships a local MCP server, so a coding agent can inspect and edit the open file. `Design, MCP, Desktop, Free` |
 | [**Hang a Masterpiece**](https://hangamasterpiece.com/your-room) | Upload a photo of your room: AI suggests public-domain paintings, sizes, frames and gallery-wall layouts to scale, then prints them framed to order. `Design, Art, Web, Freemium` |
+| [**Refto**](https://refto.one/) | Mac library for design references: images, videos, PDFs and web pages, searchable by what they show, with AI models that run on the Mac. `Design, Mac, Paid, 15-day trial` |
 </details>
 
 <details> 
@@ -643,6 +649,7 @@ Star this repo if you find it useful ⭐
 | Title/Link | Description |
 |---|---|
 | [**✅Awesome AI Tools by Toolkitly**](https://github.com/ToolkitlyAI/awesome-ai-tools/tree/master) | chrom extension|
+| [**Awesome AI Startups**](https://github.com/nowork-studio/awesome-ai-startups) | Curated open-source directory of indie-built AI startups, open to free pull request submissions. |
 | 1 | [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) | MIT-licensed MCP servers (keyless hosted docs + Ed25519 prepaid spend, zero crypto-withdrawal endpoints) and OpenAPI 3.0.3 for AI agent virtual Visa/MC cards, 150+ country travel eSIMs, and 20,000+ gift cards | [Docs](https://api-docs.imbawallet.com/agent) | — |
 
 </details>
