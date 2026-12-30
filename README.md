@@ -890,6 +890,7 @@ Suggested Category: Image Tools |Free|
 | [**EveryApp AI Video Generator**](https://everyapp.pro/ai-video-generator) | Describe a scene and get a 4 to 15 second clip with motion and sound from nine models, including Kling 3.0, Veo 3.1 and Seedance 2.0. `Video, Web, Freemium` |Freemium|
 | [**Wan2.2**](https://github.com/Wan-Video/Wan2.2) | Wan: Open and Advanced Large-Scale Video Generative Models |Freemium|
 | [**BeatMV**](https://beatmv.ai/) | AI music video generator that turns any song or MP3 into a beat-synced video. |
+| [**FastFaceSwap**](https://fastfaceswap.live/) | Real-time webcam face swap, anime/3D restyle and live outfit try-on on cloud GPUs, in the browser or as a virtual camera for Zoom, Discord and OBS; 18 free credits on sign-up. `Video, Web, Paid` |Paid|
 </details>
 
 <details>
