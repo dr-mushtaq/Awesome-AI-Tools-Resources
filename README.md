@@ -640,7 +640,8 @@ Star this repo if you find it useful ⭐
 | Title/Link | Description |Paid-Free|Feedback|
 |---|---|---|----|
 | [**✅pdf24**](https://tools.pdf24.org/en/extract-pdf-pages) |extract specific page from pdf files|
-| [**EveryApp PDF tools**](https://everyapp.pro/pdf-tools) | Free browser tools to merge, split, compress, convert, sign and edit PDF files, part of a 300+ tool collection. `PDF, Web, Free Tier` |Free|
+| [**✅EveryApp PDF tools**](https://everyapp.pro/pdf-tools) | Free browser tools to merge, split, compress, convert, sign and edit PDF files, part of a 300+ tool collection. `PDF, Web, Free Tier` |Free|
+| [**✅Killer Tools**](https://github.com/SteveTheKiller) |8 free, open-source apps for Windows, Linux and Android (PDF editor, encrypted notes and calendar with sync, file manager, network scanner, screenshot tool, PC repair, MCP server)|
 </details>
 
 <details> 
