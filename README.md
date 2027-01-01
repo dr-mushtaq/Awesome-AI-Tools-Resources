@@ -1391,6 +1391,7 @@ Suggested Category: Image Tools |Free|
 | [**✅ Prompt Maker**](https://chatgpt.com/g/g-hhh4w3eov-prompt-maker) |Write better prompts inside any AI chat|
 | [**✅ ainews**](https://ainews.tech/skills) |A free index for AI learners — guides, prompts, skills, tools, glossary|
 | [**✅ 50 ChatGPT Image Prompts**](https://sifuyik.substack.com/p/50-chatgpt-image-prompts?utm_source=share&utm_medium=android&r=f2squ&triedRedirect=true) |50 ChatGPT Image Prompts|
+| [**DinGo API Cost Calculator**](https://cedar15243.github.io/dingo-for-codex/en/budget/#tokens) | Estimate API costs for repeated prompts from uncached input, cache reads and output, then compare a monthly plan. `Prompt, Web` | Free |
 | [**EveryApp LLM Token Counter**](https://everyapp.pro/llm-token-counter) | Count the tokens in a prompt as you type: exact for GPT models, estimates for Claude and Gemini, with context window use. Text stays on your device. `Prompt, Web, Free` |Free|
 </details>
 
