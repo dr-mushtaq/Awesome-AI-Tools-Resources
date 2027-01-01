@@ -1381,6 +1381,7 @@ Suggested Category: Image Tools |Free|
 | Title/Link | Description |Free-Paid|
 |---|---|---|
 | [**✅Prompt Refiner**](https://promptrefiner.ai/) | Optimizes rough ideas into high-quality prompts. |
+| [**DSH Explore**](https://dshapp.ai/templates?lang=en) | Try a creative coding prompt in your AI assistant, then check the resulting interaction against an example. | Free templates, Web, Coding |
 | [**✅Enhanceaigpt**](https://enhanceaigpt.com/auth) | It enghance the prompt and give high-quality prompts. |
 | [**✅Prompt Engine**](https://www.promptengine.cc/free-tools/chatgpt-prompt-improver) | Turn your existing ChatGPT prompt into a more powerful version that will get you the best result possible every single time.|
 | [**✅GeneratePrompt.AI**](https://generateprompt.ai/en/) | he Easiest Way to Supercharge Your Prompts ✨.|
