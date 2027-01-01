@@ -934,6 +934,7 @@ Suggested Category: Image Tools |Free|
 | **✅Rev**| Professional transcription service |
 | **✅Sonix**|Automatic transcription and translation|
 | [**EveryApp Text to Speech**](https://everyapp.pro/text-to-speech) | Paste text, pick one of six natural English voices and download the speech as an MP3; free up to 1,000 characters. `Text to Speech, Web, Freemium` |Freemium|
+| [**AudioSmith**](https://actnow.dev/audiosmith) | Mac app for text to speech, voice cloning, audiobooks and transcription, with models that run on the Mac. Needs Apple silicon. `Text to Speech, Mac, Open Source, Free` |Free|
 </details>
 
 <details> 
