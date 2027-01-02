@@ -235,6 +235,7 @@ Star this repo if you find it useful ⭐
 
 | Title/Link | Description |Tage|
 |---|---|---|
+| [**Lille**](https://github.com/Townsvilledh/free-agent) | Free, open-source (AGPL-3.0) autonomous AI agent for Android with persistent chats, tasks in a visible browser panel, encrypted backup to your own Google Drive, and a companion wallet hard-capped at USD 5 per transaction and USD 20 per day. Sign-in uses a Fluid username via WalletConnect. Free APK via the invite page: https://bitcoin-or-nothing.pages.dev/invite | AI Agent, Assistant, Free, Open Source, Android |
 | [**500Toolbox**](https://www.500toolbox.com/) | 500+ free online tools (PDF, image, converters, calculators, developer utilities, AI tools); most tools run on the user's device, heavier file conversions process on a server and files are deleted after processing; no signup. | AI Tools, Free, Web, MCP |
 | [**StudyArena**](https://studyarena.com) | Students compare three anonymous AI answers to a study question, vote, and then reveal the models for free. | Multi-Model, Chatbot, Free Tier, Web |
 | [**Genspark**](https://www.genspark.ai/) | Research  | Multi-Model, Chatbot, Free Tier, Web |
