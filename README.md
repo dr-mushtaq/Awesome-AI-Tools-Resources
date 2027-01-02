@@ -922,6 +922,7 @@ Suggested Category: Image Tools |Free|
 |---|---|
 | [**✅interviews.chat**](https://www.interviews.chat/#interview-copilot) | Interview AI delivers real-time suggestions and live transcription to keep you sharp and confident throughout your interview |
 | [**✅NeverApply**](https://neverapply.co) | AI job-search agent that matches you to jobs, tailors your resume for each role, and applies with your approval |
+| [**✅OpeningsFirst**](https://openingsfirst.com/ai) | Job search inside ChatGPT or Claude: finds new jobs on 150,000+ employers' own career pages (US and India) and tailors your resume. One full application free, then a paid membership |
 </details>
 
 <details> 
