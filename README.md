@@ -706,6 +706,7 @@ Star this repo if you find it useful ⭐
 | [✅Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) | Replay structured drawing instructions as whiteboard explanations and inspect model comparisons; new lessons require API keys. |
 | [✅classroomarcade⭐](https://classroomarcade.space/) | Replay structured drawing instructions as whiteboard explanations and inspect model comparisons; new lessons require API keys. |
 | [✅pixelbabel](https://www.pixelbabel.com/) |  free browser game where you learn the basics by walking around a pixel-art town that speaks the language. |
+| [高斯课堂（ai-teacher.me）](https://ai-teacher.me/) | Interactive one-on-one AI math tutoring for junior-high students, with step-by-step whiteboard explanations and dynamic geometry. |
 </details>
 </details>
 </details>
